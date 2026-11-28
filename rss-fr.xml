@@ -5,9 +5,23 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog pour les collectionneurs à l'étranger en quête de jeux rétro japonais — guides boutiques, tutoriels d'importation, et les histoires derrière les titres.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Fri, 27 Nov 2026 08:25:10 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:34:12 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-fr.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Que signifient 日焼け et ヤケ ? La décoloration des jeux japonais</title>
+      <link>https://gamekataban.com/blog/fr/2026-11-29-glossary-hiyake-yake-sun-fading.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/fr/2026-11-29-glossary-hiyake-yake-sun-fading.html</guid>
+      <description>日焼け ou ヤケ dans une annonce japonaise : boîte, étiquette, cartouche ou console décolorée ou jaunie. Mentions courantes chez Suruga-ya, et quoi faire.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Regrouper ses colis Buyee en un seul carton : le Regroupement de commandes pas à pas, le délai de stockage de 30 jours et les frais</title>
+      <link>https://gamekataban.com/blog/fr/2026-11-29-buyee-package-consolidation-guide.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/fr/2026-11-29-buyee-package-consolidation-guide.html</guid>
+      <description>Le regroupement Buyee est gratuit : demandez-le depuis Ma Page une fois tout arrivé, avant de payer l'envoi. Délai de 30 jours, frais et le piège.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Sortis en Amérique, jamais en Europe : cinq jeux SNES et leurs cartouches japonaises moins chères</title>
       <link>https://gamekataban.com/blog/fr/2026-11-28-snes-games-never-released-in-europe-japanese-cartridges.html</link>

@@ -5,9 +5,23 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Fri, 27 Nov 2026 08:25:10 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:34:11 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Was bedeuten 日焼け und ヤケ? Ausbleichen bei japanischen Spielen</title>
+      <link>https://gamekataban.com/blog/de/2026-11-29-glossary-hiyake-yake-sun-fading.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-11-29-glossary-hiyake-yake-sun-fading.html</guid>
+      <description>日焼け oder ヤケ im japanischen Angebot heißt: Hülle, Etikett, Modul oder Konsole sind ausgeblichen oder vergilbt. Häufige Angaben bei Suruga-ya; was tun?</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Buyee-Pakete in eine Kiste packen: der Kombiversand Schritt für Schritt, die 30-Tage-Lagerfrist und die Gebühren</title>
+      <link>https://gamekataban.com/blog/de/2026-11-29-buyee-package-consolidation-guide.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-11-29-buyee-package-consolidation-guide.html</guid>
+      <description>Kombiversand bei Buyee ist kostenlos: in „Mein Konto“ beantragen, wenn alles da ist und bevor du den Versand zahlst. 30-Tage-Frist, Gebühren, der Haken.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>In Amerika erschienen, in Europa nie: Fünf SNES-Spiele und ihre günstigeren japanischen Module</title>
       <link>https://gamekataban.com/blog/de/2026-11-28-snes-games-never-released-in-europe-japanese-cartridges.html</link>
