@@ -5,8 +5,24 @@
     <link>https://gamekataban.com/blog/</link>
     <description>A blog for overseas collectors hunting down Japanese retro games — shop guides, import how-tos, and the stories behind the titles.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:34:11 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:03:12 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>What Do 特典 and 限定版 Mean? Bonus Items and Limited Editions in Japanese Listings</title>
+      <link>https://gamekataban.com/blog/2026-11-30-glossary-tokuten-genteiban-limited-edition.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/2026-11-30-glossary-tokuten-genteiban-limited-edition.html</guid>
+      <description>特典 is a bonus item and 限定版 a limited edition. The edition words on Suruga-ya, and listings that sell only the box (外箱のみ) or the bonus (特典のみ).</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>Rendering Ranger: R2 on Super Famicom: The Turrican Creator’s Japan-Only Shooter, Its 2022 Reissue, and How to Find SHVC-AVCJ</title>
+      <link>https://gamekataban.com/blog/2026-11-30-rendering-ranger-r2-super-famicom-shvc-avcj.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/2026-11-30-rendering-ranger-r2-super-famicom-shvc-avcj.html</guid>
+      <description>Rendering Ranger: R2’s Super Famicom cartridge (1995) is SHVC-AVCJ and was sold only in Japan. Search the code at Suruga-ya. Plus the 2022 SNES reissue.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
 
     <item>
       <title>What Does 日焼け or ヤケ Mean? Sun-Fading on Japanese Games</title>

@@ -5,9 +5,23 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog pour les collectionneurs à l'étranger en quête de jeux rétro japonais — guides boutiques, tutoriels d'importation, et les histoires derrière les titres.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:34:12 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:03:12 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-fr.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Que signifient 特典 et 限定版 ? Bonus et éditions limitées japonaises</title>
+      <link>https://gamekataban.com/blog/fr/2026-11-30-glossary-tokuten-genteiban-limited-edition.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/fr/2026-11-30-glossary-tokuten-genteiban-limited-edition.html</guid>
+      <description>特典 est un bonus et 限定版 une édition limitée. Les mots des éditions chez Suruga-ya, et les annonces de la boîte seule (外箱のみ) ou du bonus seul (特典のみ).</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Rendering Ranger: R2 sur Super Famicom : le jeu de tir réservé au Japon du créateur de Turrican, sa réédition de 2022, et comment trouver SHVC-AVCJ</title>
+      <link>https://gamekataban.com/blog/fr/2026-11-30-rendering-ranger-r2-super-famicom-shvc-avcj.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/fr/2026-11-30-rendering-ranger-r2-super-famicom-shvc-avcj.html</guid>
+      <description>La cartouche Super Famicom de Rendering Ranger: R2 (1995) est SHVC-AVCJ et n'est sortie qu'au Japon. Cherchez le code sur Suruga-ya. Et sa réédition 2022.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Que signifient 日焼け et ヤケ ? La décoloration des jeux japonais</title>
       <link>https://gamekataban.com/blog/fr/2026-11-29-glossary-hiyake-yake-sun-fading.html</link>
