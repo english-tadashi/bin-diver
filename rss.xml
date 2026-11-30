@@ -5,8 +5,24 @@
     <link>https://gamekataban.com/blog/</link>
     <description>A blog for overseas collectors hunting down Japanese retro games — shop guides, import how-tos, and the stories behind the titles.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:03:12 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:02:33 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Using a Japanese Console Abroad: 100 V Power, AC Adapters, Step-Down Transformers and Video Output</title>
+      <link>https://gamekataban.com/blog/2026-12-01-japanese-console-power-video-abroad.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/2026-12-01-japanese-console-power-video-abroad.html</guid>
+      <description>On a Japanese AC adapter, 入力 is input and 出力 is output. Why the NES adapter must never power a Famicom, when to use a step-down transformer, and PAL TVs.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>Landstalker on Mega Drive: Why the Japanese 1992 Cartridge Is the Original, and How to Find G-5517</title>
+      <link>https://gamekataban.com/blog/2026-12-01-landstalker-mega-drive-g-5517.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/2026-12-01-landstalker-mega-drive-g-5517.html</guid>
+      <description>Japan’s Landstalker cartridge is G-5517; search ランドストーカー 皇帝の財宝 at Suruga-ya and Buyee, as the code finds other things. How it differs in the West.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
 
     <item>
       <title>What Do 特典 and 限定版 Mean? Bonus Items and Limited Editions in Japanese Listings</title>
@@ -540,7 +556,7 @@
       <title>Twinkle Popo: How HAL's Game Became Kirby's Dream Land</title>
       <link>https://gamekataban.com/blog/2026-10-14-kirby-dream-land-game-boy-dmg-kyj.html</link>
       <guid isPermaLink="true">https://gamekataban.com/blog/2026-10-14-kirby-dream-land-game-boy-dmg-kyj.html</guid>
-      <description>Twinkle Popo was the name HAL planned for Kirby's Dream Land, with 26,000 copies already on order, before it was reworked. Its Game Boy code is DMG-KYJ.</description>
+      <description>Look for DMG-KYJ on the Japanese cartridge. How HAL's Twinkle Popo, already on order, became Nintendo's Kirby, and why Kirby was white in America.</description>
       <pubDate>Wed, 14 Oct 2026 00:00:00 +0900</pubDate>
     </item>
 

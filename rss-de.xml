@@ -5,9 +5,23 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:03:12 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:02:33 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Eine japanische Konsole im Ausland nutzen: 100 V Netzspannung, Netzteile, Abwärtstransformatoren und Videoausgang</title>
+      <link>https://gamekataban.com/blog/de/2026-12-01-japanese-console-power-video-abroad.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-01-japanese-console-power-video-abroad.html</guid>
+      <description>Auf dem japanischen Netzteil heißt 入力 Eingang und 出力 Ausgang. Warum das NES-Netzteil nie an ein Famicom darf, wann du einen Abwärtstrafo brauchst, und PAL.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Landstalker – Die Schätze von König Nolo auf dem Mega Drive: warum das japanische Modul von 1992 das Original ist, und wie du G-5517 findest</title>
+      <link>https://gamekataban.com/blog/de/2026-12-01-landstalker-mega-drive-g-5517.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-01-landstalker-mega-drive-g-5517.html</guid>
+      <description>Das japanische Landstalker-Modul ist G-5517; such ランドストーカー 皇帝の財宝 bei Suruga-ya und Buyee, denn der Code findet anderes. Was anders ist als im Westen.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Was bedeuten 特典 und 限定版? Boni und limitierte Editionen aus Japan</title>
       <link>https://gamekataban.com/blog/de/2026-11-30-glossary-tokuten-genteiban-limited-edition.html</link>

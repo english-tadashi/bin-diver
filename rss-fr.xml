@@ -5,9 +5,23 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog pour les collectionneurs à l'étranger en quête de jeux rétro japonais — guides boutiques, tutoriels d'importation, et les histoires derrière les titres.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:03:12 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:02:33 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-fr.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Utiliser une console japonaise à l'étranger : courant de 100 V, adaptateurs secteur, transformateurs abaisseurs et sortie vidéo</title>
+      <link>https://gamekataban.com/blog/fr/2026-12-01-japanese-console-power-video-abroad.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/fr/2026-12-01-japanese-console-power-video-abroad.html</guid>
+      <description>Sur l'adaptateur japonais, 入力 veut dire entrée et 出力 sortie. Pourquoi l'adaptateur NES ne va jamais sur une Famicom, quand prendre un abaisseur, et le PAL.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Landstalker : Le Trésor du Roi Nole sur Mega Drive — pourquoi la cartouche japonaise de 1992 est l'originale, et comment trouver G-5517</title>
+      <link>https://gamekataban.com/blog/fr/2026-12-01-landstalker-mega-drive-g-5517.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/fr/2026-12-01-landstalker-mega-drive-g-5517.html</guid>
+      <description>La cartouche japonaise de Landstalker est G-5517 ; cherchez ランドストーカー 皇帝の財宝 chez Suruga-ya et Buyee, le code trouve autre chose. Les écarts avec l'Occident.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Que signifient 特典 et 限定版 ? Bonus et éditions limitées japonaises</title>
       <link>https://gamekataban.com/blog/fr/2026-11-30-glossary-tokuten-genteiban-limited-edition.html</link>

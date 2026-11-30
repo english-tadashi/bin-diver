@@ -5,9 +5,23 @@
     <link>https://gamekataban.com/blog/</link>
     <description>為海外收藏家打造的日本復古遊戲部落格——商店指南、進口教學，以及遊戲背後的故事。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:03:12 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:19:58 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-zh.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>在海外使用日本主機：100 V 電源、AC 電源轉接器、降壓變壓器與影像輸出</title>
+      <link>https://gamekataban.com/blog/zh/2026-12-01-japanese-console-power-video-abroad.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/zh/2026-12-01-japanese-console-power-video-abroad.html</guid>
+      <description>日本電源轉接器標示的「入力」是輸入、「出力」是輸出。為何北美 NES 的轉接器絕不能接紅白機、何時需要降壓變壓器，以及 PAL 電視的畫面。</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Mega Drive 版《秘境魔寶》：為什麼1992年的日版卡匣才是原版，以及如何找到 G-5517</title>
+      <link>https://gamekataban.com/blog/zh/2026-12-01-landstalker-mega-drive-g-5517.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/zh/2026-12-01-landstalker-mega-drive-g-5517.html</guid>
+      <description>《秘境魔寶》日版卡匣是 G-5517；在駿河屋與 Buyee 請用日文全名「ランドストーカー 皇帝の財宝」搜尋，用商品編號大多會找到其他東西。另說明與西方版的差異。</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>「特典」「限定版」是什麼意思？日本二手遊戲的附贈品與版本</title>
       <link>https://gamekataban.com/blog/zh/2026-11-30-glossary-tokuten-genteiban-limited-edition.html</link>
@@ -166,7 +180,7 @@
       <title>在日本駿河屋實體店買復古遊戲：2026年11月起的免稅、店鋪庫存搜尋與 Kataban</title>
       <link>https://gamekataban.com/blog/zh/2026-11-19-suruga-ya-retro-games-guide-for-visitors.html</link>
       <guid isPermaLink="true">https://gamekataban.com/blog/zh/2026-11-19-suruga-ya-retro-games-guide-for-visitors.html</guid>
-      <description>秋葉原Game館與大阪日本橋2家店的頁面，有「商品在庫検索」可查該店庫存。另整理我們能確認的免稅資訊，以及在店內用 Kataban 確認遊戲。</description>
+      <description>我們找不到駿河屋的免稅頁面，能否退稅請在結帳櫃檯問。2026年11月起日本改為先付後退：含稅購買，出境經海關確認後退稅。另教你查秋葉原、日本橋店的庫存。</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>

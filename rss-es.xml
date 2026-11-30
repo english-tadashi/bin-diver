@@ -5,9 +5,23 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog para coleccionistas extranjeros que buscan videojuegos retro japoneses — guías de tiendas, cómo importar, y las historias detrás de los títulos.</description>
     <language>es-es</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:03:12 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:02:33 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-es.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Usar una consola japonesa fuera de Japón: corriente de 100 V, adaptadores, transformadores reductores y salida de vídeo</title>
+      <link>https://gamekataban.com/blog/es/2026-12-01-japanese-console-power-video-abroad.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-01-japanese-console-power-video-abroad.html</guid>
+      <description>En el adaptador japonés, 入力 es entrada y 出力 es salida. Por qué el de NES nunca va en una Famicom, cuándo usar un transformador reductor y la imagen PAL.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>Landstalker en Mega Drive: por qué el cartucho japonés de 1992 es el original, y cómo encontrar G-5517</title>
+      <link>https://gamekataban.com/blog/es/2026-12-01-landstalker-mega-drive-g-5517.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-01-landstalker-mega-drive-g-5517.html</guid>
+      <description>El cartucho japonés de Landstalker es G-5517; busca ランドストーカー 皇帝の財宝 en Suruga-ya y Buyee, el código da otras cosas. Qué cambia frente a Occidente.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>¿Qué significan 特典 y 限定版? Extras y ediciones limitadas japonesas</title>
       <link>https://gamekataban.com/blog/es/2026-11-30-glossary-tokuten-genteiban-limited-edition.html</link>
@@ -796,7 +810,7 @@
       <title>¿Quién creó Street Fighter? Historia de 1987 (parte 1)</title>
       <link>https://gamekataban.com/blog/es/2026-09-02-street-fighter-development-history-1.html</link>
       <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-09-02-street-fighter-development-history-1.html</guid>
-      <description>Takashi Nishiyama creó Street Fighter en Capcom en 1987 y Ryu lleva su nombre. Nació de un boceto pasado entre compañeros en una aburrida reunión.</description>
+      <description>Un boceto en una aburrida reunión de Capcom en 1987, una bola de fuego casi imposible y placas sin vender: así empezó la saga, según Yoshiki Okamoto.</description>
       <pubDate>Wed, 02 Sep 2026 00:00:00 +0900</pubDate>
     </item>
     <item>

@@ -5,9 +5,23 @@
     <link>https://gamekataban.com/blog/</link>
     <description>해외 컬렉터를 위한 일본 레트로 게임 블로그 — 매장 가이드, 수입 방법, 그리고 타이틀 뒤에 숨은 이야기.</description>
     <language>ko-kr</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:03:12 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:02:33 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-ko.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>일본 게임기를 해외에서 쓰기: 100 V 전원, AC 어댑터, 강압 변압기, 영상 출력</title>
+      <link>https://gamekataban.com/blog/ko/2026-12-01-japanese-console-power-video-abroad.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/ko/2026-12-01-japanese-console-power-video-abroad.html</guid>
+      <description>일본 어댑터 표시의 「入力」은 입력, 「出力」은 출력입니다. 북미 NES 어댑터를 패미컴에 쓰면 안 되는 이유, 강압 변압기가 필요한 경우, PAL TV 화면을 다룹니다.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>메가 드라이브판 《랜드스토커》: 1992년 일본판 카트리지가 오리지널인 이유, 그리고 G-5517을 찾는 법</title>
+      <link>https://gamekataban.com/blog/ko/2026-12-01-landstalker-mega-drive-g-5517.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/ko/2026-12-01-landstalker-mega-drive-g-5517.html</guid>
+      <description>《랜드스토커》 일본판 카트리지는 G-5517입니다. 스루가야·Buyee에서는 일본어 제목 「ランドストーカー 皇帝の財宝」로 찾으세요. 서구판과의 차이도 정리합니다.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>特典·限定版 뜻: 일본 중고 게임의 특전과 한정판</title>
       <link>https://gamekataban.com/blog/ko/2026-11-30-glossary-tokuten-genteiban-limited-edition.html</link>
