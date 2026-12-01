@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:02:33 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:55:03 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Über Buyee bei Yahoo! Auctions und Mercari kaufen: Gebote, Sniper-Gebote und Mercari-Bestellungen Schritt für Schritt</title>
+      <link>https://gamekataban.com/blog/de/2026-12-02-buyee-yahoo-auctions-mercari-guide.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-02-buyee-yahoo-auctions-mercari-guide.html</guid>
+      <description>Bei Buyee heißt Yahoo! Auctions „JDirectItems Auction“. Bieten, Sniper-Gebot, Kauf bei Mercari, was du vorher prüfst und was nicht rückgängig geht.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Eine japanische Konsole im Ausland nutzen: 100 V Netzspannung, Netzteile, Abwärtstransformatoren und Videoausgang</title>
       <link>https://gamekataban.com/blog/de/2026-12-01-japanese-console-power-video-abroad.html</link>

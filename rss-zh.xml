@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>為海外收藏家打造的日本復古遊戲部落格——商店指南、進口教學，以及遊戲背後的故事。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:19:58 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:55:02 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-zh.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>透過 Buyee 在 Yahoo! 拍賣與 Mercari 購買：下標、預約下標與 Mercari 下單的步驟</title>
+      <link>https://gamekataban.com/blog/zh/2026-12-02-buyee-yahoo-auctions-mercari-guide.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/zh/2026-12-02-buyee-yahoo-auctions-mercari-guide.html</guid>
+      <description>Yahoo! 拍賣在 Buyee 上叫「JDirectItems Auction」。整理下標、預約下標與 Mercari 下單的步驟、事前要確認的事，以及得標後無法反悔的事。</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>在海外使用日本主機：100 V 電源、AC 電源轉接器、降壓變壓器與影像輸出</title>
       <link>https://gamekataban.com/blog/zh/2026-12-01-japanese-console-power-video-abroad.html</link>
