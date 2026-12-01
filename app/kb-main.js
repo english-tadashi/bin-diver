@@ -2018,6 +2018,7 @@ let platFallback = null;   // 予備の検索で出したときだけ {label}。
 //   照合は型番の頭から（startsWith）。★DATA の全型番（O・0・I・1 を含む 8,244 種）で、型番を丸ごと打ち間違えたときに別の作品が混ざる組み合わせは0（2026-10-14）。
 //   途中で切った打ち間違い（TPO1・SHVC-0 など4〜6字）では、O と 0 だけ違う型番の系統が両方出る（34通り）。0件の代わりなので許す。
 // ③ ひらがな・カタカナ: 両方をカタカナにそろえた索引で照合し直す（バクバクアニマル → ばくばくアニマル）。索引は初めて要るときに作る。
+// ③' 半角ローマ数字と算用数字（2026-12-01）は下の romanArabic。
 // ④ 機種名（案B2）は上の stripPlatform。①〜④の順に試し、最初に1件以上出たものを使う。
 const KANA = s => s.replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt(0) + 0x60));
 var HAYK = null, HAY4K = null, CODEKEYS_NOP = null, CODEKEYS_OI = null, JANIDX = null;   // applyBlogAliases が HAY を伸ばしたら HAYK・HAY4K は作り直す
@@ -2025,7 +2026,31 @@ const kanaHay  = () => HAYK  || (HAYK  = HAY.map(KANA));
 const kanaHay4 = () => HAY4K || (HAY4K = HAY4.map(KANA));
 const REGION_SUFFIX = /[-\s](JPN|USA|EUR|NOE|FRA|ESP|ITA|UKV|AUS|KOR|CHN|HKG|ASI|EUU|FAH|SCN)$/i;
 const HAS_KANA = /[ぁ-ゖァ-ヶ]/;
-const OI = k => k.replace(/O/g, '0').replace(/I/g, '1');   // ②' 型番の O・0 と I・1 をそろえる（codeKey 済みの大文字に掛ける）
+const OI = k => k.replace(/O/g, '0').replace(/I/g, '1');
+// ③' 半角ローマ数字 ↔ 算用数字（2026-12-01・こはさん決定「II 以上の2字だけ」）。全角のⅡは fold が索引と検索語の両方で 2 にしているので、ここは半角英字の II・III・IV… だけ。
+//   ・ローマ数字 → 数字: 前後が英字・数字でない II〜XX（2字以上・正しい並び・大文字小文字どちらも）。1字の I・V・X は入れない（ロックマンX → ロックマン10 の取り違え）。
+//   ・数字 → ローマ数字: 前後が数字・小数点でない 2〜20（全角数字も・0 で始まる 09 などは入れない）。DATA の和題が「仁王II」「二ノ国II」のように半角英字のとき用。
+//   ★0件のとき・打ち終わり（deep）だけ。索引（HAY・catalog/index-*）と fold は変えない（fold_md5 も不変）。
+//   実測（12/1・題名を他方の書き方で打った 12,322 通り）: 今0件の 10,739 通りのうち 8,150 通りが本作に当たる（4,345 作品）・別作品だけ 18。
+//   重さ: 全件走査1回 ≈ 20〜34ms（CPU 4倍遅く）。0件のときだけ最大2回（＋かなをそろえた2回）。
+const RN_A = {I:1, V:5, X:10};
+const RN_OK = /^(X{0,2})(IX|IV|V?I{0,3})$/;
+const toRoman = n => { let s = ''; for(const [v, c] of [[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']]) while(n >= v){ s += c; n -= v; } return s; };
+function romanArabic(s){
+  const out = [];
+  const a = s.replace(/(?<![A-Za-z0-9])([IVXivx]{2,5})(?![A-Za-z0-9])/g, (m, r) => {
+    const u = r.toUpperCase(); if(!RN_OK.test(u)) return m;
+    let n = 0; for(let i=0; i<u.length; i++){ const x = RN_A[u[i]], y = RN_A[u[i+1]] || 0; n += x < y ? -x : x; }
+    return n >= 2 && n <= 20 ? String(n) : m;
+  });
+  if(a !== s) out.push(a);
+  const b = s.replace(/(?<![0-9０-９.．])([1-9１-９][0-9０-９]?)(?![0-9０-９.．])/g, (m, d) => {
+    const n = +d.replace(/[０-９]/g, c => c.charCodeAt(0) - 0xFF10);
+    return n >= 2 && n <= 20 ? toRoman(n) : m;
+  });
+  if(b !== s) out.push(b);
+  return out;
+}   // ②' 型番の O・0 と I・1 をそろえる（codeKey 済みの大文字に掛ける）
 function passFilters(i, pf, pv, yv){ const r=DATA[i]; return (pf==='All'||r[2]===pf) && (yv==='All'||r[4]===yv) && (pv==='All'||PUBS[i].includes(pv)); }
 function idxResult(idx, s, lane){ return {res: idx.map(i=>DATA[i]), resIdx: idx, resLane: idx.map(()=>lane), lo: fold(accent(s)), qk: codeKey(s.trim()), sq: squash(s), r5: romaFold(s)}; }
 function fallbackOne(s, pf, pv, yv, onlyPlat, folded){   // ①〜③（onlyPlat は ④ で機種を外したあとに絞るとき。folded は外したあとの語＝fold 済み）
@@ -2058,6 +2083,11 @@ function fallbackOne(s, pf, pv, yv, onlyPlat, folded){   // ①〜③（onlyPlat
   if(HAS_KANA.test(t)){   // ③ ひらがな・カタカナ
     const m = matchAll(s, pf, pv, yv, onlyPlat, true);
     if(m.res.length) return {m, label: 'hiragana = katakana'};
+  }
+  for(const x of romanArabic(t)){   // ③' 半角ローマ数字と算用数字（2026-12-01・クロススウォードII → クロススウォード2・仁王2 ← 仁王II）
+    let m = matchAll(x, pf, pv, yv, onlyPlat);
+    if(!m.res.length && HAS_KANA.test(x)) m = matchAll(x, pf, pv, yv, onlyPlat, true);
+    if(m.res.length) return {m, label: 'II = 2'};
   }
   return null;
 }
