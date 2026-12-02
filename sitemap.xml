@@ -14379,6 +14379,99 @@
   </url>
   <!-- ===== タグページここまで ===== -->
 
+  <!-- ===== Kataban Lists（/lists/・tools/build_lists.py のページ。build_feeds.py の生成物） ===== -->
+
+  <url>
+    <loc>https://gamekataban.com/lists/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/lists/zh/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/lists/ko/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/lists/japan-best-selling-games-1998.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/japan-best-selling-games-1998.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/japan-best-selling-games-1998.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/japan-best-selling-games-1998.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/japan-best-selling-games-1998.html"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/lists/zh/japan-best-selling-games-1998.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/japan-best-selling-games-1998.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/japan-best-selling-games-1998.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/japan-best-selling-games-1998.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/japan-best-selling-games-1998.html"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/lists/ko/japan-best-selling-games-1998.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/japan-best-selling-games-1998.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/japan-best-selling-games-1998.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/japan-best-selling-games-1998.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/japan-best-selling-games-1998.html"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/lists/japan-only-retro-horror-games.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/japan-only-retro-horror-games.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/japan-only-retro-horror-games.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/japan-only-retro-horror-games.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/japan-only-retro-horror-games.html"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/lists/zh/japan-only-retro-horror-games.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/japan-only-retro-horror-games.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/japan-only-retro-horror-games.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/japan-only-retro-horror-games.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/japan-only-retro-horror-games.html"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/lists/ko/japan-only-retro-horror-games.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/japan-only-retro-horror-games.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/japan-only-retro-horror-games.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/japan-only-retro-horror-games.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/japan-only-retro-horror-games.html"/>
+  </url>
+  <!-- ===== Kataban Lists ここまで ===== -->
+
   <!-- ===== 作品ページ（/games/・tools/build_games.py の生成物・en/zh/ko） ===== -->
 
   <url>
