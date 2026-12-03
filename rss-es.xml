@@ -5,9 +5,23 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog para coleccionistas extranjeros que buscan videojuegos retro japoneses — guías de tiendas, cómo importar, y las historias detrás de los títulos.</description>
     <language>es-es</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:14:56 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:29:42 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-es.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>¿Qué significan 非売品, 体験版 y 見本品? Promocionales, demos y muestras</title>
+      <link>https://gamekataban.com/blog/es/2026-12-04-glossary-hibaihin-taikenban-demo-promo.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-04-glossary-hibaihin-taikenban-demo-promo.html</guid>
+      <description>非売品 es un artículo promocional no venal, 体験版 una demo y 見本品 una muestra. Las palabras de Suruga-ya, de 店頭デモ用 a 当選品, para no confundir promo y demo.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>ChuChu Rocket! en Dreamcast: por qué el lanzamiento japonés de 1999 es el original, el pack con mando que solo salió en Japón, y cómo encontrar HDR-0039</title>
+      <link>https://gamekataban.com/blog/es/2026-12-04-chuchu-rocket-dreamcast-hdr-0039.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-04-chuchu-rocket-dreamcast-hdr-0039.html</guid>
+      <description>El disco japonés de Dreamcast de ChuChu Rocket! es HDR-0039; el pack con mando, solo de Japón, HDR-0048. Busca el código en Buyee y el título en Suruga-ya.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Impuestos de importación de juegos retro de Japón en 2026: lo que pagas al recibir el paquete, país por país</title>
       <link>https://gamekataban.com/blog/es/2026-12-03-import-tax-on-retro-games-from-japan-by-country.html</link>
