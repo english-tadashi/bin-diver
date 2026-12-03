@@ -2018,7 +2018,7 @@ let platFallback = null;   // 予備の検索で出したときだけ {label}。
 //   照合は型番の頭から（startsWith）。★DATA の全型番（O・0・I・1 を含む 8,244 種）で、型番を丸ごと打ち間違えたときに別の作品が混ざる組み合わせは0（2026-10-14）。
 //   途中で切った打ち間違い（TPO1・SHVC-0 など4〜6字）では、O と 0 だけ違う型番の系統が両方出る（34通り）。0件の代わりなので許す。
 // ③ ひらがな・カタカナ: 両方をカタカナにそろえた索引で照合し直す（バクバクアニマル → ばくばくアニマル）。索引は初めて要るときに作る。
-// ③' 半角ローマ数字と算用数字（2026-12-01）は下の romanArabic。
+// ③' 半角ローマ数字と算用数字（2026-12-01）は下の romanArabic。③'' 長音の記号（2026-12-02）は下の LONG_MARK。③''' ローマ字のゆれ（2026-12-02）は下の romajiYure。
 // ④ 機種名（案B2）は上の stripPlatform。①〜④の順に試し、最初に1件以上出たものを使う。
 const KANA = s => s.replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt(0) + 0x60));
 var HAYK = null, HAY4K = null, CODEKEYS_NOP = null, CODEKEYS_OI = null, JANIDX = null;   // applyBlogAliases が HAY を伸ばしたら HAYK・HAY4K は作り直す
@@ -2051,6 +2051,31 @@ function romanArabic(s){
   if(b !== s) out.push(b);
   return out;
 }   // ②' 型番の O・0 と I・1 をそろえる（codeKey 済みの大文字に掛ける）
+// ③'' 長音の記号（2026-12-02・こはさん決定「案A」）: 検索語に ā ī ū ē ō（長音符）か â î û ê ô（山形）があるときだけ、記号を外した語で matchAll をもう1回。
+//   ・原因: 第5レーンの romaFold は検索語の記号を外さない（lo は fold(accent(s)) なのに r5 は romaFold(s)）。そのため Gakkō de Atta Kowai Hanashi が
+//     索引の gakkodeattakowaihanashi（row[9] gakkou… を畳んだもの）に当たらなかった。記号を外せば、row[9] の ou・oo・uu を畳む第2・第5レーンで当たる。
+//   ★0件のとき・打ち終わり（deep）だけ。新しい索引は作らない。索引（HAY・catalog/index-*）・fold・romaFold は変えない（fold_md5 も不変）。
+//   ★英題（row[0]）の ou（Koumeiden）を畳む案B は見送り（初回の索引づくりがスマホ相当で 1〜4 秒）。
+//   実測（12/2・長音を含む題名 2,500 本を記号つき・記号なしで 5,000 通り）: 今0件の 1,262 通りのうち 1,204 通りが本作に当たる・別作品だけ 0。
+const LONG_MARK = /[āīūēōâîûêôĀĪŪĒŌÂÎÛÊÔ]/;
+// ③''' ローマ字のゆれ（2026-12-02・こはさん決定「m→n は外す」）: 英字だけの語が0件のとき、検索語だけをカタログのローマ字欄（row[9]）の書き方に寄せて matchAll をもう1回。
+//   ・カタログの書き方（37,602 行）: を＝o（wo は 0）・は＝wa（ha 16）・へ＝e（he 17）・ヘボン式（si 137・tu 288 は少数）。
+//   ・寄せ方: ① を wo→o・は ha→wa・へ he→e（前後が空白の語だけ） ② 訓令式→ヘボン式 si→shi・ti→chi（chi・shi の中は除く）・tu→tsu・zi→ji・hu→fu（chu・shu は除く）
+//     ③ 長音の逆 ou→o・uu→u（カタログの英題 row[0] は ō で書かれ、fold(accent) で o になっている＝Jikkyou → jikkyo）。
+//     それでも0件で wa・e があれば、少数派の ha・he に戻した語でもう1回（最大2回）。
+//   ★n＋b・p→m の言い換えは入れない（英語の Mortal Kombat II が Konbat になって MK3 などに当たった）。
+//   ★0件のとき・打ち終わり（deep）だけ。索引・fold・romaFold は変えない（新しい索引なし）。
+//   実測（12/2・ローマ字欄を利用者の書き方に変えた試算）: wo で打つ 556 通り中 523・訓令式 544 中 487・英題の ō を ou で打つ 122 中 106 が本作に当たる・別作品だけ 0。
+const ASCII_ONLY = /^[\x00-\x7f]+$/;
+function romajiYure(t){
+  if(!ASCII_ONLY.test(t)) return [];
+  const b = ' ' + fold(t) + ' ';
+  const v1 = b.replace(/ wo /g,' o ').replace(/ ha /g,' wa ').replace(/ he /g,' e ')
+              .replace(/si/g,'shi').replace(/(?<![cs])ti/g,'chi').replace(/tu/g,'tsu').replace(/zi/g,'ji').replace(/(?<![cs])hu/g,'fu')
+              .replace(/ou/g,'o').replace(/uu/g,'u');
+  const v2 = v1.replace(/ wa /g,' ha ').replace(/ e /g,' he ');
+  return [...new Set([v1, v2].map(x => x.trim()))].filter(x => x && x !== b.trim());
+}
 function passFilters(i, pf, pv, yv){ const r=DATA[i]; return (pf==='All'||r[2]===pf) && (yv==='All'||r[4]===yv) && (pv==='All'||PUBS[i].includes(pv)); }
 function idxResult(idx, s, lane){ return {res: idx.map(i=>DATA[i]), resIdx: idx, resLane: idx.map(()=>lane), lo: fold(accent(s)), qk: codeKey(s.trim()), sq: squash(s), r5: romaFold(s)}; }
 function fallbackOne(s, pf, pv, yv, onlyPlat, folded){   // ①〜③（onlyPlat は ④ で機種を外したあとに絞るとき。folded は外したあとの語＝fold 済み）
@@ -2088,6 +2113,14 @@ function fallbackOne(s, pf, pv, yv, onlyPlat, folded){   // ①〜③（onlyPlat
     let m = matchAll(x, pf, pv, yv, onlyPlat);
     if(!m.res.length && HAS_KANA.test(x)) m = matchAll(x, pf, pv, yv, onlyPlat, true);
     if(m.res.length) return {m, label: 'II = 2'};
+  }
+  if(LONG_MARK.test(t)){   // ③'' 長音の記号（2026-12-02・こはさん決定 案A）: Gakkō → Gakko で探し直す（ō = ou = oo = o は第2・第5レーンが row[9] で畳む）
+    const m = matchAll(accent(t), pf, pv, yv, onlyPlat);
+    if(m.res.length) return {m, label: 'ō = o'};
+  }
+  for(const x of romajiYure(t)){   // ③''' ローマ字のゆれ（2026-12-02・こはさん決定）: Kimi wo Matsu → kimi o matsu・Jikkyou → jikkyo（英字だけの語・最大2回）
+    const m = matchAll(x, pf, pv, yv, onlyPlat);
+    if(m.res.length) return {m, label: 'romaji spelling'};
   }
   return null;
 }
