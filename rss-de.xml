@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:29:42 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:28:17 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Läuft ein japanisches Spiel auf deiner Konsole? Eine Tabelle zur Regionssperre für japanische, nordamerikanische und europäische Konsolen</title>
+      <link>https://gamekataban.com/blog/de/2026-12-05-japanese-games-region-lock-chart.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-05-japanese-games-region-lock-chart.html</guid>
+      <description>Famicom-Module brauchen an der NES einen Adapter, die Dreamcast eine Boot-Disc; Switch und Game Boy sind regionsfrei. Vom Famicom bis zur PS5, mit Quellen.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Was bedeuten 非売品, 体験版 und 見本品? Werbeartikel, Demos und Muster</title>
       <link>https://gamekataban.com/blog/de/2026-12-04-glossary-hibaihin-taikenban-demo-promo.html</link>

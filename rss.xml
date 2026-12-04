@@ -5,8 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>A blog for overseas collectors hunting down Japanese retro games — shop guides, import how-tos, and the stories behind the titles.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:29:41 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:28:17 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Will a Japanese Game Run on Your Console? A Region-Lock Chart for Japanese, North American and European Consoles</title>
+      <link>https://gamekataban.com/blog/2026-12-05-japanese-games-region-lock-chart.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/2026-12-05-japanese-games-region-lock-chart.html</guid>
+      <description>Japanese Famicom carts need an adapter on an NES, Dreamcast discs a boot disc, while Switch and Game Boy games run anywhere. Famicom to PS5, with sources.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
 
     <item>
       <title>What Do 非売品, 体験版 and 見本品 Mean? Promos, Demos and Samples in Japan</title>

@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>為海外收藏家打造的日本復古遊戲部落格——商店指南、進口教學，以及遊戲背後的故事。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:29:41 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:28:17 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-zh.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>日本遊戲能在你的主機上玩嗎？日本、北美與歐洲主機的區域鎖速查表</title>
+      <link>https://gamekataban.com/blog/zh/2026-12-05-japanese-games-region-lock-chart.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/zh/2026-12-05-japanese-games-region-lock-chart.html</guid>
+      <description>從紅白機到 Switch，哪些日本遊戲能在哪些主機上玩的速查表：日本、北美與歐洲主機各自是直接可用、需要轉接器或開機光碟，還是需要改機，每一項都附上資料來源。</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>「非売品」「体験版」「見本品」是什麼意思？宣傳品、試玩版與樣品</title>
       <link>https://gamekataban.com/blog/zh/2026-12-04-glossary-hibaihin-taikenban-demo-promo.html</link>

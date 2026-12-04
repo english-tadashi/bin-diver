@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog pour les collectionneurs à l'étranger en quête de jeux rétro japonais — guides boutiques, tutoriels d'importation, et les histoires derrière les titres.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:29:42 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:28:17 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-fr.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Un jeu japonais fonctionnera-t-il sur votre console ? Un tableau du zonage pour les consoles japonaises, nord-américaines et européennes</title>
+      <link>https://gamekataban.com/blog/fr/2026-12-05-japanese-games-region-lock-chart.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/fr/2026-12-05-japanese-games-region-lock-chart.html</guid>
+      <description>Une cartouche Famicom exige un adaptateur sur NES, la Dreamcast un disque de démarrage ; Switch et Game Boy sont sans zonage. De la Famicom à la PS5.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Que signifient 非売品, 体験版 et 見本品 ? Promos, démos et échantillons</title>
       <link>https://gamekataban.com/blog/fr/2026-12-04-glossary-hibaihin-taikenban-demo-promo.html</link>

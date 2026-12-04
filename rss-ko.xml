@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>해외 컬렉터를 위한 일본 레트로 게임 블로그 — 매장 가이드, 수입 방법, 그리고 타이틀 뒤에 숨은 이야기.</description>
     <language>ko-kr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:29:42 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:28:17 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-ko.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>일본 게임이 내 본체에서 돌아갈까? 일본·북미·유럽 본체별 지역 잠금 한눈에 보기</title>
+      <link>https://gamekataban.com/blog/ko/2026-12-05-japanese-games-region-lock-chart.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/ko/2026-12-05-japanese-games-region-lock-chart.html</guid>
+      <description>일본 패미컴 카트리지는 NES에서 어댑터가, 드림캐스트는 부트 디스크가 필요하고 Switch·게임보이는 지역 잠금이 없습니다. 패미컴부터 PS5까지 출처와 함께.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>非売品·体験版·見本品 뜻: 일본 게임의 홍보품·체험판·견본품</title>
       <link>https://gamekataban.com/blog/ko/2026-12-04-glossary-hibaihin-taikenban-demo-promo.html</link>
