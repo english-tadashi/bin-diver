@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:28:17 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:46:55 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Marvelous auf dem Super Famicom: Eiji Aonumas erstes Spiel als Director, vor Zelda, und wie du SHVC-AVRJ findest</title>
+      <link>https://gamekataban.com/blog/de/2026-12-06-marvelous-super-famicom-shvc-avrj.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-06-marvelous-super-famicom-shvc-avrj.html</guid>
+      <description>Das Super-Famicom-Modul von Marvelous (1996) ist SHVC-AVRJ und erschien nur in Japan. Such den Code bei Suruga-ya. Eiji Aonumas erste Regie, vor Zelda.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Läuft ein japanisches Spiel auf deiner Konsole? Eine Tabelle zur Regionssperre für japanische, nordamerikanische und europäische Konsolen</title>
       <link>https://gamekataban.com/blog/de/2026-12-05-japanese-games-region-lock-chart.html</link>
