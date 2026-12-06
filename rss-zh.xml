@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>為海外收藏家打造的日本復古遊戲部落格——商店指南、進口教學，以及遊戲背後的故事。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:46:55 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:46:19 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-zh.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>海外訪客的 Comiket 109 指南</title>
+      <link>https://gamekataban.com/blog/zh/2026-12-07-comiket-c109-guide-for-overseas-visitors.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/zh/2026-12-07-comiket-c109-guide-for-overseas-visitors.html</guid>
+      <description>Comiket 109 於2026年12月29日至31日舉行，同人遊戲在第2天的東7館。該買哪種手環、怎麼選日子、要帶什麼。</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>超級任天堂版《Marvelous》：青沼英二在《薩爾達傳說》之前首次擔任總監的作品，以及如何找到 SHVC-AVRJ</title>
       <link>https://gamekataban.com/blog/zh/2026-12-06-marvelous-super-famicom-shvc-avrj.html</link>

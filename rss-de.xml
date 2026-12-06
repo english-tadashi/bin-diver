@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:46:55 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:46:20 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Comiket 109: Leitfaden für Besucher aus dem Ausland</title>
+      <link>https://gamekataban.com/blog/de/2026-12-07-comiket-c109-guide-for-overseas-visitors.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-07-comiket-c109-guide-for-overseas-visitors.html</guid>
+      <description>Die Comiket 109 läuft vom 29. bis 31. Dezember 2026; Doujin-Spiele gibt es an Tag 2 in East Hall 7. Welches Armband, welcher Tag und was du mitnimmst.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Marvelous auf dem Super Famicom: Eiji Aonumas erstes Spiel als Director, vor Zelda, und wie du SHVC-AVRJ findest</title>
       <link>https://gamekataban.com/blog/de/2026-12-06-marvelous-super-famicom-shvc-avrj.html</link>
