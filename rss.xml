@@ -5,8 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>A blog for overseas collectors hunting down Japanese retro games — shop guides, import how-tos, and the stories behind the titles.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:46:19 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:18:17 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Heisei, Shōwa, Reiwa: How to Spot a Japanese Era Year on a Box or Manual and Turn It into a Western Year</title>
+      <link>https://gamekataban.com/blog/2026-12-08-japanese-era-years-heisei-showa-to-western.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/2026-12-08-japanese-era-years-heisei-showa-to-western.html</guid>
+      <description>平成3年 on a Japanese box or manual means 1991: add 1925 to a Shōwa (昭和) year, 1988 to Heisei (平成), 2018 to Reiwa (令和). Plus 1989, 2019 and a 1975–2026 table.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
 
     <item>
       <title>Comiket 109 for Overseas Visitors: Wristbands, Which Day to Go, Doujin Games and Corporate Booths</title>
@@ -113,10 +121,10 @@
     </item>
 
     <item>
-      <title>How to Combine Buyee Packages Into One Box: Consolidation Step by Step, the 30-Day Storage Clock and the Fees</title>
+      <title>Buyee Package Consolidation: Ship Items in One Box</title>
       <link>https://gamekataban.com/blog/2026-11-29-buyee-package-consolidation-guide.html</link>
       <guid isPermaLink="true">https://gamekataban.com/blog/2026-11-29-buyee-package-consolidation-guide.html</guid>
-      <description>Buyee consolidation is free: apply in My Page once every item has arrived, before paying shipping. The 30-day storage clock, per-box fees and the catch.</description>
+      <description>Shipping several Buyee items abroad in one box? Package Consolidation is free: apply in My Page when all arrive, before paying shipping. Fees and limits.</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 
@@ -572,7 +580,7 @@
       <title>After Burner on Famicom: Sunsoft’s Japan-Only Cartridge for Anyone Back in the Cockpit</title>
       <link>https://gamekataban.com/blog/2026-10-20-after-burner-famicom-ss13-6200.html</link>
       <guid isPermaLink="true">https://gamekataban.com/blog/2026-10-20-after-burner-famicom-ss13-6200.html</guid>
-      <description>Sega’s 1987 jet game went to many Japanese systems, and the most interesting home version is Sunsoft’s 1989 Famicom cartridge, SS13-6200: really After Burner II, sold only in Japan. With the Mark III and Mega Drive versions, and how to find each one.</description>
+      <description>SS13-6200 is Sunsoft’s 1989 Famicom After Burner, sold only in Japan and really After Burner II. How it differs from the NES cart and where to buy it.</description>
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0900</pubDate>
     </item>
 

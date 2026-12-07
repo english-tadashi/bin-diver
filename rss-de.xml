@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:46:20 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:01:45 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Heisei, Shōwa, Reiwa: wie du ein japanisches Ärajahr auf Schachtel oder Anleitung findest und in ein westliches Jahr umrechnest</title>
+      <link>https://gamekataban.com/blog/de/2026-12-08-japanese-era-years-heisei-showa-to-western.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-08-japanese-era-years-heisei-showa-to-western.html</guid>
+      <description>平成3年 auf Schachtel oder Anleitung ist 1991: Addiere 1925 zu Shōwa (昭和), 1988 zu Heisei (平成), 2018 zu Reiwa (令和). Dazu 1989, 2019 und Tabelle 1975–2026.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Comiket 109: Leitfaden für Besucher aus dem Ausland</title>
       <link>https://gamekataban.com/blog/de/2026-12-07-comiket-c109-guide-for-overseas-visitors.html</link>

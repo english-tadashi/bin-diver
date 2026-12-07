@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>為海外收藏家打造的日本復古遊戲部落格——商店指南、進口教學，以及遊戲背後的故事。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:46:19 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:01:45 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-zh.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>平成、昭和、令和：如何在遊戲盒或說明書上找出日本年號，並換算成西元</title>
+      <link>https://gamekataban.com/blog/zh/2026-12-08-japanese-era-years-heisei-showa-to-western.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/zh/2026-12-08-japanese-era-years-heisei-showa-to-western.html</guid>
+      <description>遊戲盒或說明書上的 平成3年 就是1991年：昭和加1925、平成加1988、令和加2018。另有兩個年號的1989與2019年，以及1975到2026年對照表。</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>海外訪客的 Comiket 109 指南</title>
       <link>https://gamekataban.com/blog/zh/2026-12-07-comiket-c109-guide-for-overseas-visitors.html</link>
