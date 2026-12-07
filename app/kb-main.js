@@ -376,7 +376,21 @@ function naHit(i, lo, sq){   // 0 = 当たらない・1 = 北米名の日本版�
   const a = NA_Q.get(lo), b = sq ? NA_Q.get('\u0000' + sq) : null;
   return ((a && a.has(k)) || (b && b.has(k))) ? (NA_FIRST.has(k) ? 2 : 1) : 0;
 }
-function rankHits(idx, lanes, lo, qk, sq, r5){
+function rankHits(idx, lanes, lo, qk, sq, r5, vars){
+  // ★2026-12-04（search-numeral-always）: vars は数字とローマ数字を入れ替えた語（numVariants）。行ごとに、元の語と入れ替えた語の段のうち良いほうで並べる
+  //   （Final Fantasy 4 と Final Fantasy IV で同じ並び）。北米名（naHit）は元の語だけで見る（Final Fantasy 2 で北米名 Final Fantasy II の SFC FF4 を上げない）。
+  if(vars && vars.length){
+    const base = rankKeys(idx, lanes, lo, qk, sq, r5, true);
+    const vk = vars.map(v => rankKeys(idx, lanes, v.lo, v.qk, v.sq, v.r5, false));
+    const keyed = base.map((b, n) => { let k = b; for(const v of vk){ const x = v[n]; if(x.g < k.g || (x.g === k.g && x.y < k.y)) k = x; } return k; });
+    keyed.sort((a, b) => a.g - b.g || a.dl - b.dl || a.y - b.y || idx[a.n] - idx[b.n]);   // 最後は DATA の順（結果を合わせた順に左右されず、4 と IV で同じ並び）
+    return keyed.map(x => x.n);
+  }
+  const keyed = rankKeys(idx, lanes, lo, qk, sq, r5, true);
+  keyed.sort((a, b) => a.g - b.g || a.dl - b.dl || a.y - b.y || a.n - b.n);   // 最後は元の順（DATA の順）
+  return keyed.map(x => x.n);
+}
+function rankKeys(idx, lanes, lo, qk, sq, r5, useNa){
   const wbRe = new RegExp('^' + reEsc(lo) + '(\\s|$)');
   const wwRe = new RegExp('(^|\\s)' + reEsc(lo) + '(\\s|$)');
   const loT = lo.replace(/^the /, '');
@@ -385,13 +399,12 @@ function rankHits(idx, lanes, lo, qk, sq, r5){
   const keyed = idx.map((i, n) => {
     const yr = parseInt(DATA[i][4], 10) || 9999;   // 年が無い行は同じ段の最後
     const dl = DATA[i][12] ? 1 : 0;
-    const na = naHit(i, lo, sq);
+    const na = useNa ? naHit(i, lo, sq) : 0;
     if(na) return { n, g: na === 2 ? -2 : -1, dl, y: yr };      // 北米名の日本版（段0より上。rf はさらに上）
     const t = rankTier(i, lanes[n], lo, qk, sq, r5, wbRe, wwRe, loT);
     return { n, g: t === 2 ? 1 : t, dl, y: t <= 2 ? yr : 0 };   // 段1（前方一致）と段2（語として含む）は同じ扱い（Mario Kart → Super Mario Kart が元祖）
   });
-  keyed.sort((a, b) => a.g - b.g || a.dl - b.dl || a.y - b.y || a.n - b.n);   // 最後は元の順（DATA の順）
-  return keyed.map(x => x.n);
+  return keyed;
 }
 
 // 英題の曖昧さ判定。strong = NFKC → 小文字化 → 空白・中黒・約物(P)・記号(S)を全除去
@@ -2051,6 +2064,73 @@ function romanArabic(s){
   if(b !== s) out.push(b);
   return out;
 }   // ②' 型番の O・0 と I・1 をそろえる（codeKey 済みの大文字に掛ける）
+// ★2026-12-04（search-numeral-always・こはさん指示）: 数字とローマ数字を、0件のときだけでなく常に同じとみなす（Final Fantasy 4 で FF IV の行が上に出る）。
+//   run() の普通の検索で、元の語に加えて入れ替えた語でも matchAll を流して結果を合わせ、並びは rankHits が行ごとに良いほうの段で決める。
+//   ・ローマ数字 → 数字: 前後が英字・数字でない II〜XX（2字以上。1字の I・V・X は入れない＝Mega Man X・FF X・ロックマンX はそのまま）。
+//   ・数字 → ローマ数字: 1〜2桁の 2〜20 で、前に英字・数字・小数点・ハイフン・アポストロフィ、後ろに英字・数字・小数点が無いものだけ
+//     （2000・2001 などの年・X3・MK2・3D・2nd・10-2 の後ろの 2・型番の中の数字は入れ替えない）。
+//     1字になる 5→V・10→X は、入れ替えた語のすぐ後に数字が付く行（Mega Man X2・ROCKMAN X3）が無いときだけ使う（Mega Man 10 が Mega Man X に流れない。FINAL FANTASY 5・10 は V・X に当たる）。
+//   ・入れ替えた語で増えた行は、入れ替えた語の後ろが英数字で続かない当たり方のものだけ（II で III・2 で 20 に当たらない）。見るのは題名の列と別名（HAY）。
+//   ・語が数字・ローマ数字だけ（2・II）、数字以外の文字が2字未満、型番らしい語（空白なしで英字と数字）のときは入れ替えない。
+//   ★索引（HAY・catalog/index-*）と fold は変えない（fold_md5 も不変）。0件のときの ③'（romanArabic）は残す。
+const NV_ROMAN = /(?<![A-Za-z0-9])([IVXivx]{2,5})(?![A-Za-z0-9])/g;
+const NV_DIGIT = /(?<![A-Za-z0-9０-９.．'’\-‐])([1-9１-９][0-9０-９]?)(?![A-Za-z0-9０-９.．])/g;
+function numVariants(s){
+  const t = (s || '').trim();
+  if(!t) return [];
+  if(!/\s/.test(t) && /[A-Za-z]/.test(t) && /\d/.test(t)) return [];   // 型番らしい語（SLPS01750・DMG-RWA-2）
+  const rest = t.replace(NV_ROMAN, '').replace(NV_DIGIT, '').replace(/[\s\p{P}\p{S}]/gu, '');
+  if(rest.length < 2) return [];
+  const out = [];
+  let conv = false;
+  const a = t.replace(NV_ROMAN, (m, r) => {
+    const u = r.toUpperCase(); if(!RN_OK.test(u)) return m;
+    let n = 0; for(let i=0; i<u.length; i++){ const x = RN_A[u[i]], y = RN_A[u[i+1]] || 0; n += x < y ? -x : x; }
+    if(n < 2 || n > 20) return m;
+    conv = true; return String(n);
+  });
+  if(conv) out.push({ text: a, single: false });
+  let single = false; conv = false;
+  const b = t.replace(NV_DIGIT, (m, d) => {
+    const n = +d.replace(/[０-９]/g, c => c.charCodeAt(0) - 0xFF10);
+    if(n < 2 || n > 20) return m;
+    const r = toRoman(n); if(r.length === 1) single = true;
+    conv = true; return r;
+  });
+  if(conv) out.push({ text: b, single });
+  return out;
+}
+// 入れ替えた語での当たりのうち、語の後ろが英数字で続かないもの（II → III・2 → 20 を外す）。HAY は題名の列と別名を \n でつないだもの
+function nvBounded(i, lo){
+  const h = HAY[i]; let p = h.indexOf(lo);
+  while(p >= 0){ const c = h.charAt(p + lo.length); if(!c || !/[a-z0-9]/.test(c)) return true; p = h.indexOf(lo, p + 1); }
+  return false;
+}
+function nvFollowedByDigit(i, lo){
+  const h = HAY[i]; let p = h.indexOf(lo);
+  while(p >= 0){ if(/[0-9]/.test(h.charAt(p + lo.length))) return true; p = h.indexOf(lo, p + 1); }
+  return false;
+}
+function matchNum(s, pf, pv, yv){
+  const m = matchAll(s, pf, pv, yv, null);
+  const vs = numVariants(s);
+  if(!vs.length || !m.lo) return m;
+  const have = new Set(m.resIdx), vars = [];
+  for(const v of vs){
+    const x = matchAll(v.text, pf, pv, yv, null);
+    if(!x.lo || x.lo === m.lo) continue;
+    // 1字の V・X: 入れ替えた語のすぐ後に数字が付く行（mega man x2・rockman x3）があれば、その V・X は作品名の一部なので使わない
+    //   （Mega Man 10 が Mega Man X に流れない。FINAL FANTASY 5 → V・10 → X は使う。X-2 は fold で「x 2」なので当たらない）
+    if(v.single && x.resIdx.some(i => nvFollowedByDigit(i, x.lo))) continue;
+    vars.push({lo: x.lo, qk: x.qk, sq: x.sq, r5: x.r5});
+    x.resIdx.forEach((i, n) => {
+      if(have.has(i) || !nvBounded(i, x.lo)) return;
+      have.add(i); m.res.push(x.res[n]); m.resIdx.push(i); m.resLane.push(x.resLane[n]);
+    });
+  }
+  if(vars.length) m.vars = vars;
+  return m;
+}
 // ③'' 長音の記号（2026-12-02・こはさん決定「案A」）: 検索語に ā ī ū ē ō（長音符）か â î û ê ô（山形）があるときだけ、記号を外した語で matchAll をもう1回。
 //   ・原因: 第5レーンの romaFold は検索語の記号を外さない（lo は fold(accent(s)) なのに r5 は romaFold(s)）。そのため Gakkō de Atta Kowai Hanashi が
 //     索引の gakkodeattakowaihanashi（row[9] gakkou… を畳んだもの）に当たらなかった。記号を外せば、row[9] の ou・oo・uu を畳む第2・第5レーンで当たる。
@@ -2307,7 +2387,7 @@ function run(opts){
     results.innerHTML='';
     return;
   }
-  let m = matchAll(q.value, pf, pv, yv, null);
+  let m = matchNum(q.value, pf, pv, yv);   // 2026-12-04: 数字とローマ数字を常に同じとみなす（matchNum）
   let pending = false;   // 打ち終わりに探し直しを待っている
   if(m.lo && !m.res.length){   // 予備の検索: 0件のときだけ（① バーコード → ② 型番 → ③ ひらがな・カタカナ → ④ 機種名）
     const fb = deep ? fallbackSearch(q.value, pf, pv, yv) : quickBarcode(q.value, pf, pv, yv);
@@ -2328,7 +2408,7 @@ function run(opts){
   }
   // 並び順（案F）。検索語があるときだけ。機種・年・発売元の絞り込みだけのときは DATA の順のまま。
   // ★current に入れる前に並べる（店員ボタンの data-clerk は current[] の添字なので、入れた後に並べ替えると別の作品を指す）。
-  const sorted = lo ? rankHits(idx2, lane2s, lo, qk, sq, r5).map(n => res2[n]) : res2;
+  const sorted = lo ? rankHits(idx2, lane2s, lo, qk, sq, r5, m.vars).map(n => res2[n]) : res2;
   current=sorted; shown=Math.min(MAX,sorted.length);   // a new search always resets to the first page（畳んだ後の件数で数える）
   paint();
 }
