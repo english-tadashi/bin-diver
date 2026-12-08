@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog para coleccionistas extranjeros que buscan videojuegos retro japoneses — guías de tiendas, cómo importar, y las historias detrás de los títulos.</description>
     <language>es-es</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:01:45 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:52:33 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-es.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Eventos de videojuegos y hobby en Japón 2027</title>
+      <link>https://gamekataban.com/blog/es/2026-12-09-japan-game-hobby-events-2027-calendar.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-09-japan-game-hobby-events-2027-calendar.html</guid>
+      <description>WonFes 13–14 feb, BitSummit 21–23 may y Tokyo Game Show 16–20 sept de 2027: fechas, recintos y cómo entrar en seis eventos japoneses de juegos y hobby.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Heisei, Shōwa, Reiwa: cómo encontrar un año de era japonés en una caja o un manual y convertirlo en un año occidental</title>
       <link>https://gamekataban.com/blog/es/2026-12-08-japanese-era-years-heisei-showa-to-western.html</link>
@@ -870,10 +877,10 @@
       <pubDate>Wed, 02 Sep 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>¿Quién creó Street Fighter? Historia de 1987 (parte 1)</title>
+      <title>Creador de Street Fighter: Nishiyama y un boceto (1987)</title>
       <link>https://gamekataban.com/blog/es/2026-09-02-street-fighter-development-history-1.html</link>
       <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-09-02-street-fighter-development-history-1.html</guid>
-      <description>Un boceto en una aburrida reunión de Capcom en 1987, una bola de fuego casi imposible y placas sin vender: así empezó la saga, según Yoshiki Okamoto.</description>
+      <description>Takashi Nishiyama creó Street Fighter en Capcom en 1987, a partir de un boceto en una reunión aburrida. Yoshiki Okamoto cuenta qué falló en la recreativa.</description>
       <pubDate>Wed, 02 Sep 2026 00:00:00 +0900</pubDate>
     </item>
     <item>

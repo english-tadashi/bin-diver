@@ -73,11 +73,25 @@
 
       <div class="prose">
         <p><a href="/blog/zh/2026-09-12-nakano-broadway-route.html">中野百老匯路線</a>把Mandarake當成三個站點：遊戲店、漫畫旗艦店，還有玩具樓層。以買東西為目的來說這樣就夠用，但那也是相當簡化的版本。Mandarake在中野百老匯開的不是一家店，而是一整片街區——它自己的樓層導覽列出四個樓層、三十家以上的店面，每一家都有自己的鐵捲門、自己的招牌，以及自己那個極窄的專門領域。第一次認識 Mandarake，請先看<a href="/blog/zh/2026-11-01-what-is-mandarake-stores-tax-free-overseas.html">Mandarake 基本指南</a>。</p>
+
+        <!-- 2026-12-06（cta-1206）: 店で使う人向けの入口（バーコードの読み取り＋検索欄）。src=shopguide-top で GA4 の page_location から数える -->
+        <form class="cta" action="/" method="get" role="search" style="margin:0 0 18px;padding:18px 16px;text-align:left">
+          <p style="margin:0 0 12px"><strong>在店裡拿起一款遊戲？</strong>用手機掃描盒子或外殼背面的條碼，Kataban 會顯示英文標題、日文名稱與<span class="jp">型番</span>，幫你確認是不是要找的那一款。</p>
+          <p style="margin:0 0 14px"><a class="ctabtn" style="color:var(--accent-ink);text-decoration:none" href="/?scan=1&amp;hl=zh&amp;src=shopguide-top">開啟掃描器</a></p>
+          <p style="margin:0 0 10px;font-size:13px">沒有條碼或掃不到時，輸入卡帶側邊的編號或日文名稱：</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:stretch">
+            <input type="search" name="q" required aria-label="遊戲名稱或編號" placeholder="例：GS-9058" autocomplete="off" style="flex:1 1 200px;min-width:0;padding:12px 14px;font-size:16px;border:2px solid var(--edge);background:rgba(0,0,0,.35);color:#ffffff;border-radius:0">
+            <input type="hidden" name="src" value="shopguide-top"><input type="hidden" name="hl" value="zh">
+            <button class="ctabtn" type="submit" style="cursor:pointer">搜尋</button>
+          </div>
+          <p style="margin:10px 0 0;font-size:13px">中文名稱目前還查不到，請用日文或英文名稱。</p>
+        </form>
+
         <ul class="checklist">
           <li><strong>復古遊戲：</strong>二樓的 Galaxy（<span class="jp">ギャラクシー</span>），Mandarake 的中古遊戲店。</li>
           <li><strong>營業時間：</strong>12:00&ndash;20:00，全年無休（依 Mandarake 中野店官網）。</li>
           <li><strong>免稅：</strong>Mandarake 表示所有店鋪都參與，未稅 &#165;5,000 以上、需護照正本。自2026年11月1日起，先付含稅價格，離開日本時再退稅；詳見我們的<a href="/blog/zh/2026-11-01-what-is-mandarake-stores-tax-free-overseas.html">Mandarake 指南</a>。</li>
-          <li><strong>出發前：</strong>在 Mandarake 網路商店，用「<span class="jp">出品店舗</span>」（出品店鋪）把結果限定為「<span class="jp">中野店</span>」（中野店），再用日文名稱搜尋；加上主機的簡稱可以縮小範圍，例如 <span class="jp">SS 魔法騎士レイアース</span>。<code>GS-9058</code> 這類型號搜不到任何結果，所以請從 Kataban 複製日文名稱。</li>
+          <li><strong>出發前：</strong>在 Mandarake 網路商店，用「<span class="jp">出品店舗</span>」（出品店鋪）把結果限定為「<span class="jp">中野店</span>」（中野店），再用日文名稱搜尋；加上主機的簡稱可以縮小範圍，例如 <span class="jp">SS 魔法騎士レイアース</span>。<code>GS-9058</code> 這類型號搜不到任何結果，所以請從 <a href="/?hl=zh">Kataban</a> 複製日文名稱。</li>
         </ul>
 
         <p>第一次走會迷路，因為這些店面並不照主題分區，走廊還會繞回來。這篇是其中十九家店面的照片巡禮，照樓層排列，讓你在站到門口之前就先認得該進哪一扇。樓層依Mandarake官方的樓層導覽；各店賣什麼則以店面自己掛出來的招牌為準，若該店官網有寫明取扱商品則一併採用。</p>
@@ -302,7 +316,32 @@
 
         <p>十九家店面還不是全部。Mandarake的樓層導覽在這棟樓裡列了三十家以上，沒被拍到的那些也照同一個規則：一道鐵捲門、一個主題，和隔壁完全不重疊。沒有合併的庫存清單，也沒有統一的結帳櫃檯——每一家自己標價、自己賣自己的貨架。</p>
 
-        <p>對買遊戲的人來說，結論很單純。二樓的Galaxy是你為它而來的那家店，另外十八扇門則是「時間要抓得比路線那篇更寬」的理由。出發前先在Kataban上查好你要找的東西，記下它的日文名稱和商品編號（<span class="jp">型番</span>），接下來你就可以安心逛完其他樓層，反正你知道最後還得回頭進哪一扇門。</p>
+        <p>對買遊戲的人來說，結論很單純。二樓的Galaxy是你為它而來的那家店，另外十八扇門則是「時間要抓得比路線那篇更寬」的理由。出發前先在<a href="/?hl=zh">Kataban</a>上查好你要找的東西，記下它的日文名稱和商品編號（<span class="jp">型番</span>），接下來你就可以安心逛完其他樓層，反正你知道最後還得回頭進哪一扇門。</p>
+
+        <!-- 2026-12-06（対策2）: 購入の箱（通販・海外から買う2つの道・Kataban）。事実は Mandarake の Available Shipping Methods（TW・HK・MO に EMS・DHL）と Japan Rabbit の2つ。src=shopguide-buy -->
+        <div class="kataban-search-cta">
+          <p><strong>不去中野，也能買 Mandarake 的商品</strong></p>
+          <ul>
+            <li><a target="_blank" rel="noopener" href="https://order.mandarake.co.jp/order/?lang=en">Mandarake 官方網路商店</a>（有英文版與中文版）&mdash; 用「<span class="jp">出品店舗</span>」限定「<span class="jp">中野店</span>」，再用日文名稱搜尋。</li>
+            <li><a target="_blank" rel="noopener" href="https://earth.mandarake.co.jp/help/en/shipping_method.html">各國／地區可用的寄送方式</a>（英文，列出 EMS、DHL 等）</li>
+          </ul>
+          <p>從海外購買有兩條路：①網路商店可直接寄到台灣、香港和澳門，以日圓付款，關稅等進口費用由收件人負擔；②如果商品或寄送方式無法直接寄到你那裡，請透過代購或轉運服務。詳見<a href="/blog/zh/2026-11-01-what-is-mandarake-stores-tax-free-overseas.html">Mandarake 基本指南</a>與<a href="/blog/zh/2026-08-11-how-to-buy-japanese-retro-games-without-japanese.html">不會日文也能買到日本復古遊戲</a>。</p>
+          <p><a href="/?hl=zh&amp;src=shopguide-buy">用 Kataban 搜尋遊戲，先查日文名稱與型番 &rarr;</a> 到了中野的店裡，用下面的掃描器確認手上的那一款。</p>
+          <p style="font-size:13px">資料來源：Mandarake，<a target="_blank" rel="noopener" href="https://earth.mandarake.co.jp/help/en/shipping_method.html">Available Shipping Methods</a>（2026年4月29日更新；台灣、香港、澳門可用 EMS 與 DHL）、<a target="_blank" rel="noopener" href="https://earth.mandarake.co.jp/help/en/faq/faq-en.html">Mail Order FAQs</a>；Japan Rabbit，<a target="_blank" rel="noopener" href="https://japanrabbit.com/shops/mandarake/">How to buy from Mandarake</a>（Mandarake 有面向海外的網站，部分商品只在日文版）。2026年12月6日確認。</p>
+        </div>
+
+        <!-- 2026-12-06（cta-1206）: 店で使う人向けの入口（バーコードの読み取り＋検索欄）。src=shopguide-end で GA4 の page_location から数える -->
+        <form class="cta" action="/" method="get" role="search" style="margin:0 0 18px;padding:18px 16px;text-align:left">
+          <p style="margin:0 0 12px"><strong>在店裡拿起一款遊戲？</strong>用手機掃描盒子或外殼背面的條碼，Kataban 會顯示英文標題、日文名稱與<span class="jp">型番</span>，幫你確認是不是要找的那一款。</p>
+          <p style="margin:0 0 14px"><a class="ctabtn" style="color:var(--accent-ink);text-decoration:none" href="/?scan=1&amp;hl=zh&amp;src=shopguide-end">開啟掃描器</a></p>
+          <p style="margin:0 0 10px;font-size:13px">沒有條碼或掃不到時，輸入卡帶側邊的編號或日文名稱：</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:stretch">
+            <input type="search" name="q" required aria-label="遊戲名稱或編號" placeholder="例：GS-9058" autocomplete="off" style="flex:1 1 200px;min-width:0;padding:12px 14px;font-size:16px;border:2px solid var(--edge);background:rgba(0,0,0,.35);color:#ffffff;border-radius:0">
+            <input type="hidden" name="src" value="shopguide-end"><input type="hidden" name="hl" value="zh">
+            <button class="ctabtn" type="submit" style="cursor:pointer">搜尋</button>
+          </div>
+          <p style="margin:10px 0 0;font-size:13px">中文名稱目前還查不到，請用日文或英文名稱。</p>
+        </form>
       </div>
 
       <nav class="prose related" aria-label="相關文章">

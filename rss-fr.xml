@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog pour les collectionneurs à l'étranger en quête de jeux rétro japonais — guides boutiques, tutoriels d'importation, et les histoires derrière les titres.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:01:45 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:06:45 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-fr.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Événements jeux et loisirs au Japon en 2027</title>
+      <link>https://gamekataban.com/blog/fr/2026-12-09-japan-game-hobby-events-2027-calendar.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/fr/2026-12-09-japan-game-hobby-events-2027-calendar.html</guid>
+      <description>WonFes 13–14 fév., BitSummit 21–23 mai et Tokyo Game Show 16–20 sept. 2027 : dates, lieux et entrée de six événements pour fans de jeux et de loisirs.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Heisei, Shōwa, Reiwa : repérer une année d'ère japonaise sur une boîte ou une notice et la convertir en année occidentale</title>
       <link>https://gamekataban.com/blog/fr/2026-12-08-japanese-era-years-heisei-showa-to-western.html</link>

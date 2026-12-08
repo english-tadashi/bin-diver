@@ -5,8 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>A blog for overseas collectors hunting down Japanese retro games — shop guides, import how-tos, and the stories behind the titles.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:18:17 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:52:33 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Japan Event Calendar 2027 for Game and Hobby Fans: Wonder Festival, BitSummit, Tokyo Game Show and More</title>
+      <link>https://gamekataban.com/blog/2026-12-09-japan-game-hobby-events-2027-calendar.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/2026-12-09-japan-game-hobby-events-2027-calendar.html</guid>
+      <description>WonFes 13–14 Feb, BitSummit 21–23 May and Tokyo Game Show 16–20 Sept 2027: dates, venues and how to get in at six Japanese events for game and hobby fans.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
 
     <item>
       <title>Heisei, Shōwa, Reiwa: How to Spot a Japanese Era Year on a Box or Manual and Turn It into a Western Year</title>
@@ -1121,10 +1129,10 @@
     </item>
 
     <item>
-      <title>What Does "Junk" Mean in Japanese? (ジャンク)</title>
+      <title>Junk in Japanese (ジャンク): What It Means on Shop Tags</title>
       <link>https://gamekataban.com/blog/2026-08-22-glossary-junk.html</link>
       <guid isPermaLink="true">https://gamekataban.com/blog/2026-08-22-glossary-junk.html</guid>
-      <description>"Junk" (ジャンク) on a Japanese price tag doesn't simply mean broken. What the label promises, what it doesn't, and what to check before you buy a junk game.</description>
+      <description>In Japanese used-game shops, ジャンク (junk) means sold as-is: untested, no guarantee it works, usually no returns. What to check before you buy one.</description>
       <pubDate>Sat, 22 Aug 2026 00:00:00 +0900</pubDate>
     </item>
 

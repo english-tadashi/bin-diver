@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:01:45 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:06:45 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Spiele- und Hobby-Events in Japan 2027: Kalender</title>
+      <link>https://gamekataban.com/blog/de/2026-12-09-japan-game-hobby-events-2027-calendar.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-09-japan-game-hobby-events-2027-calendar.html</guid>
+      <description>WonFes 13.–14. Feb., BitSummit 21.–23. Mai und Tokyo Game Show 16.–20. Sept. 2027: Termine, Orte und Einlass bei sechs Events für Spiele- und Hobbyfans.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Heisei, Shōwa, Reiwa: wie du ein japanisches Ärajahr auf Schachtel oder Anleitung findest und in ein westliches Jahr umrechnest</title>
       <link>https://gamekataban.com/blog/de/2026-12-08-japanese-era-years-heisei-showa-to-western.html</link>

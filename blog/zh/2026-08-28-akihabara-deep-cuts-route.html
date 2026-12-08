@@ -75,6 +75,19 @@
         <h2>為什麼這兩間值得繞路</h2>
         <p>本系列第一、二篇介紹的是大多數人第一次逛秋葉原就會踩點的店——Super Potato、まんだらけ、Trader，以及Retro Game Camp本店和幾間連鎖店。接下來這兩間要再多走幾步路，而且都不是那種「一站買齊」的店。BEEP專攻一般復古店根本不會進貨的日系電腦與街機基板；Retro Game Camp地下店則是本店以外另開的獨立空間，如果你要找本店沒有的貨，值得特地跑一趟。這兩間對第一次逛秋葉原的人來說都不是必去，但如果你已經很清楚自己在找什麼，這裡就是下一站。</p>
 
+        <!-- 2026-12-06（cta-1206）: 店で使う人向けの入口（バーコードの読み取り＋検索欄）。src=shopguide-top で GA4 の page_location から数える -->
+        <form class="cta" action="/" method="get" role="search" style="margin:0 0 18px;padding:18px 16px;text-align:left">
+          <p style="margin:0 0 12px"><strong>在店裡拿起一款遊戲？</strong>用手機掃描盒子或外殼背面的條碼，Kataban 會顯示英文標題、日文名稱與<span class="jp">型番</span>，幫你確認是不是要找的那一款。</p>
+          <p style="margin:0 0 14px"><a class="ctabtn" style="color:var(--accent-ink);text-decoration:none" href="/?scan=1&amp;hl=zh&amp;src=shopguide-top">開啟掃描器</a></p>
+          <p style="margin:0 0 10px;font-size:13px">沒有條碼或掃不到時，輸入卡帶側邊的編號或日文名稱：</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:stretch">
+            <input type="search" name="q" required aria-label="遊戲名稱或編號" placeholder="例：GS-9058" autocomplete="off" style="flex:1 1 200px;min-width:0;padding:12px 14px;font-size:16px;border:2px solid var(--edge);background:rgba(0,0,0,.35);color:#ffffff;border-radius:0">
+            <input type="hidden" name="src" value="shopguide-top"><input type="hidden" name="hl" value="zh">
+            <button class="ctabtn" type="submit" style="cursor:pointer">搜尋</button>
+          </div>
+          <p style="margin:10px 0 0;font-size:13px">中文名稱目前還查不到，請用日文或英文名稱。</p>
+        </form>
+
         <h2>各店筆記</h2>
         <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:16px">
         <li style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start">
@@ -106,7 +119,7 @@
         <p>這兩間店的對比正是重點所在。BEEP每件商品都個別標價、貼牌，你會看到PC-98主機旁邊擺著標價六位數的未拆封NEOGEO卡帶，全部都建檔分類。地下店則完全相反：貨便宜、沒什麼整理、全靠自己挖。如果說BEEP是去找你早就知道存在的稀有品，地下店就是去挖你原本不知道自己想要的東西。</p>
 
         <h2>出發前</h2>
-        <p>這兩間店都很適合先做好功課再進去。先在Kataban查好你的願望清單，把<span class="jp">型番</span>抄下來。BEEP的標籤和地下店的紙箱上都只寫日文，但卡帶側面印的<span class="jp">型番</span>，在這兩間店裡看起來都一樣。</p>
+        <p>這兩間店都很適合先做好功課再進去。先在<a href="/?hl=zh">Kataban</a>查好你的願望清單，把<span class="jp">型番</span>抄下來。BEEP的標籤和地下店的紙箱上都只寫日文，但卡帶側面印的<span class="jp">型番</span>，在這兩間店裡看起來都一樣。</p>
 
         <div class="kataban-search-cta">
           <p><strong>在店裡看價格標籤之前</strong></p>
@@ -116,6 +129,19 @@
             <li><a href="/blog/zh/2026-08-26-glossary-cib.html">CIB</a> &mdash; 日本店家怎麼標示「附外盒與說明書」，例如<span class="jp">箱説付き</span></li>
           </ul>
         </div>
+
+        <!-- 2026-12-06（cta-1206）: 店で使う人向けの入口（バーコードの読み取り＋検索欄）。src=shopguide-end で GA4 の page_location から数える -->
+        <form class="cta" action="/" method="get" role="search" style="margin:0 0 18px;padding:18px 16px;text-align:left">
+          <p style="margin:0 0 12px"><strong>在店裡拿起一款遊戲？</strong>用手機掃描盒子或外殼背面的條碼，Kataban 會顯示英文標題、日文名稱與<span class="jp">型番</span>，幫你確認是不是要找的那一款。</p>
+          <p style="margin:0 0 14px"><a class="ctabtn" style="color:var(--accent-ink);text-decoration:none" href="/?scan=1&amp;hl=zh&amp;src=shopguide-end">開啟掃描器</a></p>
+          <p style="margin:0 0 10px;font-size:13px">沒有條碼或掃不到時，輸入卡帶側邊的編號或日文名稱：</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:stretch">
+            <input type="search" name="q" required aria-label="遊戲名稱或編號" placeholder="例：GS-9058" autocomplete="off" style="flex:1 1 200px;min-width:0;padding:12px 14px;font-size:16px;border:2px solid var(--edge);background:rgba(0,0,0,.35);color:#ffffff;border-radius:0">
+            <input type="hidden" name="src" value="shopguide-end"><input type="hidden" name="hl" value="zh">
+            <button class="ctabtn" type="submit" style="cursor:pointer">搜尋</button>
+          </div>
+          <p style="margin:10px 0 0;font-size:13px">中文名稱目前還查不到，請用日文或英文名稱。</p>
+        </form>
       </div>
 
       <nav class="prose related" aria-label="相關文章">
