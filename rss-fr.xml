@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog pour les collectionneurs à l'étranger en quête de jeux rétro japonais — guides boutiques, tutoriels d'importation, et les histoires derrière les titres.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:06:45 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:27:24 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-fr.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Atlantis no Nazo sur Famicom : 100 niveaux, quelques-uns inaccessibles, et son code produit SS4-4900</title>
+      <link>https://gamekataban.com/blog/fr/2026-12-10-atlantis-no-nazo-famicom-import-guide.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/fr/2026-12-10-atlantis-no-nazo-famicom-import-guide.html</guid>
+      <description>La cartouche Famicom d'Atlantis no Nazo (1986) porte le code SS4-4900, imprimé au dos de la boîte, et n'est sortie qu'au Japon. Cherchez-le sur Suruga-ya.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Événements jeux et loisirs au Japon en 2027</title>
       <link>https://gamekataban.com/blog/fr/2026-12-09-japan-game-hobby-events-2027-calendar.html</link>
