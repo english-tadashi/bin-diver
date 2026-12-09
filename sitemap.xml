@@ -15085,7 +15085,7 @@
 
   <url>
     <loc>https://gamekataban.com/lists/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/"/>
@@ -15095,7 +15095,7 @@
 
   <url>
     <loc>https://gamekataban.com/lists/zh/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/"/>
@@ -15105,12 +15105,42 @@
 
   <url>
     <loc>https://gamekataban.com/lists/ko/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/lists/games-renamed-outside-japan.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/games-renamed-outside-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/games-renamed-outside-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/games-renamed-outside-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/games-renamed-outside-japan.html"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/lists/zh/games-renamed-outside-japan.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/games-renamed-outside-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/games-renamed-outside-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/games-renamed-outside-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/games-renamed-outside-japan.html"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/lists/ko/games-renamed-outside-japan.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/lists/games-renamed-outside-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/lists/zh/games-renamed-outside-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/lists/ko/games-renamed-outside-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/lists/games-renamed-outside-japan.html"/>
   </url>
 
   <url>
