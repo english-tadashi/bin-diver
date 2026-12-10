@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:27:24 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:16:14 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Was „完品“ (vollständig) in einem japanischen Angebot heißt: eine Checkliste für Schachtel, Innenschachtel, Anleitung, Obi und Postkarte</title>
+      <link>https://gamekataban.com/blog/de/2026-12-11-japanese-kanpin-complete-checklist.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-11-japanese-kanpin-complete-checklist.html</guid>
+      <description>Suruga-ya zählt bei Gebrauchtspielen Außen- und Innenschachtel (内箱/中箱) und Anleitung, nicht Obi und Postkarte. Was jedes Teil ist und wie du danach fragst.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Atlantis no Nazo auf dem Famicom: 100 Level, ein paar unerreichbare und sein Produktcode SS4-4900</title>
       <link>https://gamekataban.com/blog/de/2026-12-10-atlantis-no-nazo-famicom-import-guide.html</link>
