@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog para coleccionistas extranjeros que buscan videojuegos retro japoneses — guías de tiendas, cómo importar, y las historias detrás de los títulos.</description>
     <language>es-es</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:16:14 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:21:35 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-es.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>¿Abren en Año Nuevo las tiendas de juegos de Akihabara y Nakano?</title>
+      <link>https://gamekataban.com/blog/es/2026-12-12-akihabara-nakano-retro-shops-new-year-hours.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-12-akihabara-nakano-retro-shops-new-year-hours.html</guid>
+      <description>Horario de Año Nuevo (29 de diciembre a 3 de enero) de siete tiendas de juegos retro de Akihabara y Nakano, según su aviso, con enlaces a nuestras guías.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Qué significa «完品» (completo) en un anuncio japonés: lista de caja, caja interior, manual, obi y postal</title>
       <link>https://gamekataban.com/blog/es/2026-12-11-japanese-kanpin-complete-checklist.html</link>
