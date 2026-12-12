@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog para coleccionistas extranjeros que buscan videojuegos retro japoneses — guías de tiendas, cómo importar, y las historias detrás de los títulos.</description>
     <language>es-es</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:21:35 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:53:24 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-es.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Cómo leer una etiqueta de precio de BOOKOFF: el precio, «impuestos incluidos» (税込), el estado y el contenido</title>
+      <link>https://gamekataban.com/blog/es/2026-12-13-reading-bookoff-price-tags.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-13-reading-bookoff-price-tags.html</guid>
+      <description>En una etiqueta de BOOKOFF, lee la cifra en yenes junto a 税込 (impuestos incluidos). ジャンク y ワケあり品: sin garantía de que funcione; 箱 o 説明書 con なし: falta.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>¿Abren en Año Nuevo las tiendas de juegos de Akihabara y Nakano?</title>
       <link>https://gamekataban.com/blog/es/2026-12-12-akihabara-nakano-retro-shops-new-year-hours.html</link>

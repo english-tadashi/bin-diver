@@ -5,8 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>A blog for overseas collectors hunting down Japanese retro games — shop guides, import how-tos, and the stories behind the titles.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:21:34 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:53:24 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>How to Read a BOOKOFF Price Tag: Finding the Price, “Tax Included” (税込), Condition and Contents</title>
+      <link>https://gamekataban.com/blog/2026-12-13-reading-bookoff-price-tags.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/2026-12-13-reading-bookoff-price-tags.html</guid>
+      <description>On a BOOKOFF tag, read the yen figure next to 税込 (tax included). ジャンク and ワケあり品 mean no working guarantee; 箱 or 説明書 with なし means it is missing.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
 
     <item>
       <title>Are Akihabara &amp; Nakano Game Shops Open at New Year?</title>
