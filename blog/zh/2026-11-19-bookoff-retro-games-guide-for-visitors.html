@@ -82,6 +82,8 @@
           <li><strong>在機場：</strong>在購買後90天內、託運行李之前，請海關確認商品。之後才會退稅。</li>
           <li><strong>在貨架前：</strong>開啟 <a href="/?scan=1">gamekataban.com/?scan=1</a>，掃描盒子上的條碼，確認日文名稱與型號。</li>
         </ul>
+        <!-- 2026-12-13: 検索ツールへのボタン（対策1）。押すと GA4 に tool_click（tool_from＝記事の名前）。店の store_click とは別のイベント。kataban.js は変えない（変えると一覧・タグページの ?v= が全部変わるため）。dataLayer は本番のホストにだけある＝ローカルでは送らない。src・hl は page_location 用 -->
+        <p style="margin:0 0 18px;text-align:center"><a class="ctabtn" data-kb-tool="zh-bookoff-guide" onclick="var d=window.dataLayer;d&amp;&amp;function(){d.push(arguments)}('event','tool_click',{tool_from:'zh-bookoff-guide',link_url:this.href,transport_type:'beacon'})" href="/?hl=zh&amp;src=zh-bookoff-guide" style="display:inline-block;text-decoration:none;color:var(--accent-ink);font-family:inherit;font-size:16px;line-height:1.5;letter-spacing:0;text-transform:none;max-width:100%;box-sizing:border-box">用 Kataban 查詢遊戲的<span style="white-space:nowrap">日文名稱與型號 &rarr;</span></a></p>
         <h2>在 BOOKOFF 可以免稅購物嗎？</h2>
         <p>可以，限於參與的店鋪。BOOKOFF 經營一個英文免稅網站，依日本各地區（從北海道、東北到九州、沖繩）列出店鋪清單。清單中的每家店都附有圖示，要找的是 Tax Free 圖示。</p>
         <p>遊戲屬於適用商品。BOOKOFF 把 &#8220;CD/DVD/Blu-ray/GAME&#8221; 列為可以免稅購買的商品之一，而日本觀光廳只排除金條、白金條，以及原本就免徵消費稅的商品。</p>

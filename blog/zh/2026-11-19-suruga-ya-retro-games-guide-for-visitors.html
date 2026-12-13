@@ -82,6 +82,8 @@
           <li><strong>免稅：</strong>我們沒有找到駿河屋關於免稅的頁面，所以請在結帳櫃檯詢問。有提供免稅的店，會先收稅，等你離開日本、經海關查核後再退還。</li>
           <li><strong>在貨架前：</strong>開啟 <a href="/?scan=1">gamekataban.com/?scan=1</a>，掃描盒子上的條碼，確認日文名稱與型號。</li>
         </ul>
+        <!-- 2026-12-13: 検索ツールへのボタン（対策1）。押すと GA4 に tool_click（tool_from＝記事の名前）。店の store_click とは別のイベント。kataban.js は変えない（変えると一覧・タグページの ?v= が全部変わるため）。dataLayer は本番のホストにだけある＝ローカルでは送らない。src・hl は page_location 用 -->
+        <p style="margin:0 0 18px;text-align:center"><a class="ctabtn" data-kb-tool="zh-surugaya-guide" onclick="var d=window.dataLayer;d&amp;&amp;function(){d.push(arguments)}('event','tool_click',{tool_from:'zh-surugaya-guide',link_url:this.href,transport_type:'beacon'})" href="/?hl=zh&amp;src=zh-surugaya-guide" style="display:inline-block;text-decoration:none;color:var(--accent-ink);font-family:inherit;font-size:16px;line-height:1.5;letter-spacing:0;text-transform:none;max-width:100%;box-sizing:border-box">用 Kataban 查詢遊戲的<span style="white-space:nowrap">日文名稱與型號 &rarr;</span></a></p>
         <h2>駿河屋哪些店有賣復古遊戲？</h2>
         <p>駿河屋依都道府縣列出店鋪。每家店的頁面都有地址、營業時間，以及該店經營的商品（<span class="jp">取扱商品</span>），請在這一行找 <span class="jp">レトロゲーム</span>（復古遊戲）。有些駿河屋分店只賣卡片、模型或書籍。店鋪清單和店鋪頁面只有日文，用瀏覽器的翻譯功能就足以閱讀。</p>
         <p>在東京，最先要去的是秋葉原Game館（<span class="jp">駿河屋 秋葉原ゲーム館</span>）。它已搬到外神田3-15-4 2F，並於2026年9月25日在新址重新開幕；駿河屋的店鋪頁面和 AKIBA PC Hotline 都報導了這次搬遷。我們的<a href="/blog/zh/2026-08-23-akihabara-chain-store-crawl.html">秋葉原連鎖店巡禮</a>介紹了它以及這一帶的其他大型連鎖店。在大阪，我們的<a href="/blog/zh/2026-11-19-osaka-den-den-town-nipponbashi-retro-game-shops.html">電電城指南</a>介紹了駿河屋在日本橋的2家店。</p>

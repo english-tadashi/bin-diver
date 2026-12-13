@@ -174,7 +174,8 @@
             <li><a target="_blank" rel="sponsored nofollow noopener" href="https://affiliate.suruga-ya.jp/modules/af/af_jump.php?user_id=5357&amp;goods_url=https%3A%2F%2Fwww.suruga-ya.jp%2Fsearch%3Fcategory%3D2%26search_word%3D%26utm_medium%3Daffiliate%26utm_source%3Dgamekataban.com%26utm_content%3D%252F%26utm_campaign%3Dafid5357">駿河屋：全部遊戲軟體</a>（近全新無法用搜尋篩選，請看商品名稱最後的<span class="jp">（美品）</span>）</li>
           </ul>
           <p>從台灣購買有兩條路：①駿河屋的官方海外網站（suruga-ya.com）可直接寄到台灣，但日本站的商品不一定都有上架；②只有日本站（suruga-ya.jp）才有的商品，請透過代購或轉運服務。步驟請見<a href="/blog/zh/2026-08-11-how-to-buy-japanese-retro-games-without-japanese.html">不會日文也能買到日本復古遊戲</a>。</p>
-          <p><a href="/">用 Kataban 搜尋遊戲，先查日文名稱與型番 &rarr;</a></p>
+          <!-- 2026-12-13: 検索ツールへのボタン（対策1）。押すと GA4 に tool_click（tool_from＝記事の名前）。店の store_click とは別のイベント。kataban.js は変えない（変えると一覧・タグページの ?v= が全部変わるため）。dataLayer は本番のホストにだけある＝ローカルでは送らない。src・hl は page_location 用 -->
+          <p style="margin:14px 0 0;text-align:center"><a class="ctabtn" data-kb-tool="zh-glossary-rank" onclick="var d=window.dataLayer;d&amp;&amp;function(){d.push(arguments)}('event','tool_click',{tool_from:'zh-glossary-rank',link_url:this.href,transport_type:'beacon'})" href="/?hl=zh&amp;src=zh-glossary-rank" style="display:inline-block;text-decoration:none;color:var(--accent-ink);font-family:inherit;font-size:16px;line-height:1.5;letter-spacing:0;text-transform:none;max-width:100%;box-sizing:border-box">用 Kataban 查詢遊戲的<span style="white-space:nowrap">日文名稱與型號 &rarr;</span></a></p>
         </div>
 
         <div class="kataban-search-cta">
