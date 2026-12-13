@@ -84,6 +84,14 @@
         </ul>
         <!-- 2026-12-13: 検索ツールへのボタン（対策1）。押すと GA4 に tool_click（tool_from＝記事の名前）。店の store_click とは別のイベント。kataban.js は変えない（変えると一覧・タグページの ?v= が全部変わるため）。dataLayer は本番のホストにだけある＝ローカルでは送らない。src・hl は page_location 用 -->
         <p style="margin:0 0 18px;text-align:center"><a class="ctabtn" data-kb-tool="zh-surugaya-guide" onclick="var d=window.dataLayer;d&amp;&amp;function(){d.push(arguments)}('event','tool_click',{tool_from:'zh-surugaya-guide',link_url:this.href,transport_type:'beacon'})" href="/?hl=zh&amp;src=zh-surugaya-guide" style="display:inline-block;text-decoration:none;color:var(--accent-ink);font-family:inherit;font-size:16px;line-height:1.5;letter-spacing:0;text-transform:none;max-width:100%;box-sizing:border-box">用 Kataban 查詢遊戲的<span style="white-space:nowrap">日文名稱與型號 &rarr;</span></a></p>
+        <!-- 2026-12-13（対策2）: 店ごとの免税の検索（退稅・tax free・면세）への短い答え。事実は 12/13 に公式と観光庁で取り直した（NOTES 2026-12-13） -->
+        <h2>駿河屋可以退稅嗎？</h2>
+        <p>目前無法確認。駿河屋沒有公布關於免稅的頁面；我們在2026年12月13日再次查看，駿河屋的<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/feature/shoplist/tokyo.html">店鋪清單</a>與店鋪頁面仍然沒有提到免稅。請在付款前到結帳櫃檯詢問。</p>
+        <ul>
+          <li><strong>先問：</strong>在 Kataban 的 &#8220;Show to shop staff&#8221;（給店員看）畫面點選 &#8220;Tax-free?&#8221;（可以免稅嗎？），如果答案是可以，再點 &#8220;Refund how?&#8221;（怎麼退稅？）。</li>
+          <li><strong>如果可以免稅：</strong>適用<a target="_blank" rel="noopener" href="https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html">日本觀光廳</a>的規定：同一天在同一家店購買未稅 &#165;5,000 以上、出示護照，並以含稅價格付款。</li>
+          <li><strong>出境前：</strong>在購買後90天內、託運行李之前，在機場的免稅手續機台出示護照。步驟請見我們的<a href="/blog/zh/2026-11-01-japan-tax-free-refund-method-guide.html">先付後退方式指南</a>。</li>
+        </ul>
         <h2>駿河屋哪些店有賣復古遊戲？</h2>
         <p>駿河屋依都道府縣列出店鋪。每家店的頁面都有地址、營業時間，以及該店經營的商品（<span class="jp">取扱商品</span>），請在這一行找 <span class="jp">レトロゲーム</span>（復古遊戲）。有些駿河屋分店只賣卡片、模型或書籍。店鋪清單和店鋪頁面只有日文，用瀏覽器的翻譯功能就足以閱讀。</p>
         <p>在東京，最先要去的是秋葉原Game館（<span class="jp">駿河屋 秋葉原ゲーム館</span>）。它已搬到外神田3-15-4 2F，並於2026年9月25日在新址重新開幕；駿河屋的店鋪頁面和 AKIBA PC Hotline 都報導了這次搬遷。我們的<a href="/blog/zh/2026-08-23-akihabara-chain-store-crawl.html">秋葉原連鎖店巡禮</a>介紹了它以及這一帶的其他大型連鎖店。在大阪，我們的<a href="/blog/zh/2026-11-19-osaka-den-den-town-nipponbashi-retro-game-shops.html">電電城指南</a>介紹了駿河屋在日本橋的2家店。</p>
@@ -125,16 +133,16 @@
         <div class="official-sources">
           <p><strong>資料來源</strong></p>
           <ul>
-            <li>駿河屋，<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/feature/shoplist/tokyo.html"><span class="jp">駿河屋リアルストア店舗一覧</span>（東京）</a>與<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/feature/shoplist/osaka.html">（大阪）</a>&mdash;&mdash;依都道府縣排列的店鋪；地址與營業時間；未提及免稅購物（2026年11月9日確認）</li>
-            <li>駿河屋，<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/feature/akihabara_game/index.html"><span class="jp">駿河屋 秋葉原ゲーム館</span></a>&mdash;&mdash;外神田3-15-4 2F；搬遷後於2026年9月25日重新開幕；經營商品包括 <span class="jp">レトロゲーム</span>；<span class="jp">商品在庫検索</span>，價格為駿河屋.jp 的價格，並提醒商品可能已售完；未提及免稅購物（2026年11月9日確認）</li>
-            <li>駿河屋，<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/feature/nihonbashi_main/index.html"><span class="jp">駿河屋 大阪日本橋本館</span></a>與<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/feature/nihonbashi_otome/index.html"><span class="jp">駿河屋 日本橋でんでんタウン店</span></a>的店鋪頁面&mdash;&mdash;同樣的 <span class="jp">商品在庫検索</span> 連結與提醒（2026年11月9日確認）</li>
+            <li>駿河屋，<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/feature/shoplist/tokyo.html"><span class="jp">駿河屋リアルストア店舗一覧</span>（東京）</a>與<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/feature/shoplist/osaka.html">（大阪）</a>&mdash;&mdash;依都道府縣排列的店鋪；地址與營業時間；未提及免稅購物（2026年11月9日確認；2026年12月13日再確認）</li>
+            <li>駿河屋，<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/feature/akihabara_game/index.html"><span class="jp">駿河屋 秋葉原ゲーム館</span></a>&mdash;&mdash;外神田3-15-4 2F；搬遷後於2026年9月25日重新開幕；經營商品包括 <span class="jp">レトロゲーム</span>；<span class="jp">商品在庫検索</span>，價格為駿河屋.jp 的價格，並提醒商品可能已售完；未提及免稅購物（2026年11月9日確認；2026年12月13日再確認）</li>
+            <li>駿河屋，<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/feature/nihonbashi_main/index.html"><span class="jp">駿河屋 大阪日本橋本館</span></a>與<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/feature/nihonbashi_otome/index.html"><span class="jp">駿河屋 日本橋でんでんタウン店</span></a>的店鋪頁面&mdash;&mdash;同樣的 <span class="jp">商品在庫検索</span> 連結與提醒（2026年11月9日確認；2026年12月13日再確認）</li>
             <li>駿河屋.jp，只限 <span class="jp">秋葉原ゲーム館</span> 的搜尋結果（2026年11月9日）&mdash;&mdash;<code>GS-9058</code>、<code>GS9058</code>、<code>HDR-0176</code> 與 <code>HDR0176</code>：各1件，即所指的遊戲；<code>T-14418G</code>：該店0件，全站1件；<span class="jp">魔法騎士レイアース</span>：該店7件，全站1,214件</li>
             <li>AKIBA PC Hotline!，<a target="_blank" rel="noopener" href="https://akiba-pc.watch.impress.co.jp/docs/news/news/2138650.html"><span class="jp">駿河屋 秋葉原ゲーム館が移転</span></a>（2026年9月7日）&mdash;&mdash;為搬遷於8月30日結束營業；9月25日在原本的集換式卡牌與桌遊館重新開幕（2026年11月9日確認）</li>
             <li>eBay Japan，<a target="_blank" rel="noopener" href="https://wwwcojp2.ebay.com/release/20250120">2025年1月20日的公告</a>，以及 BeeCruise（BEENOS 集團），<a target="_blank" rel="noopener" href="https://beenos.com/file/press-release/6740/20250120_bcr.pdf">同日的新聞稿</a>（PDF）&mdash;&mdash;面向日本的駿河屋.JP 與面向海外顧客的駿河屋.com；駿河屋的 eBay 商店；海外配送與諮詢由 BeeCruise 負責（2026年11月9日確認）</li>
             <li>駿河屋.com，用網頁瀏覽器搜尋 <code>GS-9058</code>&mdash;&mdash;0件（2026年11月9日人工確認）</li>
             <li>Buyee，<a target="_blank" rel="noopener" href="https://buyee.jp/addtobuyee/index?lang=en">&#8220;Add to Buyee&#8221;</a>與<a target="_blank" rel="noopener" href="https://faq.buyee.jp/article/63?lang=en">常見問題第63篇</a>&mdash;&mdash;suruga-ya.jp 列於支援的網站之中；委託會在1到3個工作天內回覆（2026年11月9日確認）</li>
-            <li>日本觀光廳，消費稅免稅店官網（Japan Tax-free Shop），<a target="_blank" rel="noopener" href="https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html">「What is the Refund Method?」（英文）</a>&mdash;&mdash;2026年11月1日以後的購買以含稅價格購買，經海關確認後退稅；90天；託運行李前在自助機台辦理；以收據為單位查核；同一天在同一家店未稅5,000日圓以上（2026年11月9日確認）</li>
-            <li>日本觀光廳，<a target="_blank" rel="noopener" href="https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html"><span class="jp">旅行者向け　よくある質問（リファンド方式）</span></a>&mdash;&mdash;託運行李無法取回；退稅的登錄方式由商店說明；經海關確認後由商店退稅；退稅方式因店而異（2026年11月9日確認）</li>
+            <li>日本觀光廳，消費稅免稅店官網（Japan Tax-free Shop），<a target="_blank" rel="noopener" href="https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html">「What is the Refund Method?」（英文）</a>&mdash;&mdash;2026年11月1日以後的購買以含稅價格購買，經海關確認後退稅；90天；託運行李前在自助機台辦理；以收據為單位查核；同一天在同一家店未稅5,000日圓以上（2026年11月9日確認；2026年12月13日再確認）</li>
+            <li>日本觀光廳，<a target="_blank" rel="noopener" href="https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html"><span class="jp">旅行者向け　よくある質問（リファンド方式）</span></a>&mdash;&mdash;託運行李無法取回；退稅的登錄方式由商店說明；經海關確認後由商店退稅；退稅方式因店而異（2026年11月9日確認；2026年12月13日再確認）</li>
             <li>Kataban，<a href="/">搜尋頁面</a>&mdash;&mdash;上文介紹的條碼掃描器、型號複製按鈕、&#8220;Buy this game&#8221; 中前往駿河屋.jp 與駿河屋.com 的連結，以及店員畫面（2026年11月9日確認）</li>
           </ul>
         </div>
