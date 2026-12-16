@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:15:01 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:51:44 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>マハラジャ (Maharaja) auf dem Famicom: Sunsofts verstecktes Adventure-RPG und der Produktcode, den wir nicht bestätigen konnten</title>
+      <link>https://gamekataban.com/blog/de/2026-12-17-maharaja-famicom-import-guide.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-17-maharaja-famicom-import-guide.html</guid>
+      <description>Fürs Famicom-Modul von マハラジャ (1989, nur Japan) ist kein Produktcode bestätigt; SUN-MHA-6200 stammt aus Sammlerlisten. Such マハラジャ bei Suruga-ya und Buyee.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Guardian Heroes auf dem Sega Saturn: warum die japanische Disc von 1996 das Original ist, warum die Sprache bei der verzweigten Geschichte zählt, und wie du GS-9031 findest</title>
       <link>https://gamekataban.com/blog/de/2026-12-16-guardian-heroes-sega-saturn-gs-9031.html</link>

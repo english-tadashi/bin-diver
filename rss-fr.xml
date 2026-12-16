@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog pour les collectionneurs à l'étranger en quête de jeux rétro japonais — guides boutiques, tutoriels d'importation, et les histoires derrière les titres.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:15:01 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:51:44 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-fr.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Maharaja sur Famicom : le RPG d'aventure caché de Sunsoft et le code produit que nous n'avons pas pu confirmer</title>
+      <link>https://gamekataban.com/blog/fr/2026-12-17-maharaja-famicom-import-guide.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/fr/2026-12-17-maharaja-famicom-import-guide.html</guid>
+      <description>La cartouche Famicom de Maharaja (1989) n'a pas de code confirmé ; SUN-MHA-6200 vient de listes de collectionneurs. Cherchez マハラジャ sur Suruga-ya et Buyee.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Guardian Heroes sur Sega Saturn : pourquoi le disque japonais de 1996 est l'original, pourquoi la langue compte dans son histoire à embranchements, et comment trouver GS-9031</title>
       <link>https://gamekataban.com/blog/fr/2026-12-16-guardian-heroes-sega-saturn-gs-9031.html</link>
