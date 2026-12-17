@@ -5,8 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>A blog for overseas collectors hunting down Japanese retro games — shop guides, import how-tos, and the stories behind the titles.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:51:44 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:06:07 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>How to Spot a Reproduction Cartridge From Photos: What to Check on Game Boy, Super Famicom, Famicom, Mega Drive and Neo Geo</title>
+      <link>https://gamekataban.com/blog/2026-12-18-spotting-reproduction-cartridges.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/2026-12-18-spotting-reproduction-cartridges.html</guid>
+      <description>A Japan-only game in English or NES shape is a repro. Check the label code, “Made in Japan”, the 3.8 mm Game Boy screw and the board; ask for back photos.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
 
     <item>
       <title>Maharaja on Famicom: Sunsoft’s Hidden Adventure RPG, and the Product Code We Could Not Confirm</title>

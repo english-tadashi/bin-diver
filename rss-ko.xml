@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>해외 컬렉터를 위한 일본 레트로 게임 블로그 — 매장 가이드, 수입 방법, 그리고 타이틀 뒤에 숨은 이야기.</description>
     <language>ko-kr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:51:44 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:06:07 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-ko.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>사진으로 리프로 카트리지 가려내기: 게임보이, 슈퍼 패미컴, 패미컴, 메가 드라이브, 네오지오에서 볼 곳</title>
+      <link>https://gamekataban.com/blog/ko/2026-12-18-spotting-reproduction-cartridges.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/ko/2026-12-18-spotting-reproduction-cartridges.html</guid>
+      <description>일본에서만 나온 게임이 영어판이거나 NES 모양이면 복제품입니다. 라벨의 코드, Made in Japan, 3.8 mm 나사, 기판을 보고 판매자에게 뒷면 사진을 부탁하세요.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>패미컴판 《マハラジャ》: 선소프트의 숨은 명작 어드벤처 RPG와 확인하지 못한 상품 코드</title>
       <link>https://gamekataban.com/blog/ko/2026-12-17-maharaja-famicom-import-guide.html</link>

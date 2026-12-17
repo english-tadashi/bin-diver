@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>為海外收藏家打造的日本復古遊戲部落格——商店指南、進口教學，以及遊戲背後的故事。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:51:44 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:06:07 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-zh.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>從照片分辨複製卡帶：Game Boy、超級任天堂、紅白機、Mega Drive 與 Neo Geo 各要看哪裡</title>
+      <link>https://gamekataban.com/blog/zh/2026-12-18-spotting-reproduction-cartridges.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/zh/2026-12-18-spotting-reproduction-cartridges.html</guid>
+      <description>只在日本發售的遊戲出現英文版或 NES 形狀，就是複製品。看標籤編號、Made in Japan、Game Boy 背面的 3.8 mm 螺絲與電路板，照片只拍正面就請賣家補拍。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>紅白機版《印度戰記》：Sunsoft 的隱藏名作冒險 RPG，以及我們無法確認的商品編號</title>
       <link>https://gamekataban.com/blog/zh/2026-12-17-maharaja-famicom-import-guide.html</link>

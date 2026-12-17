@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog para coleccionistas extranjeros que buscan videojuegos retro japoneses — guías de tiendas, cómo importar, y las historias detrás de los títulos.</description>
     <language>es-es</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:51:44 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:06:08 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-es.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Cómo detectar un cartucho de reproducción por las fotos: qué mirar en Game Boy, Super Famicom, Famicom, Mega Drive y Neo Geo</title>
+      <link>https://gamekataban.com/blog/es/2026-12-18-spotting-reproduction-cartridges.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-18-spotting-reproduction-cartridges.html</guid>
+      <description>Un juego solo japonés en inglés o con forma de NES es una reproducción. Mira el código de la etiqueta, “Made in Japan”, el tornillo de 3,8 mm y la placa.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Maharaja en Famicom: el RPG de aventuras oculto de Sunsoft y el código de producto que no hemos podido confirmar</title>
       <link>https://gamekataban.com/blog/es/2026-12-17-maharaja-famicom-import-guide.html</link>

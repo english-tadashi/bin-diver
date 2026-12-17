@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog pour les collectionneurs à l'étranger en quête de jeux rétro japonais — guides boutiques, tutoriels d'importation, et les histoires derrière les titres.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:51:44 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:06:08 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-fr.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Repérer une cartouche de reproduction sur photos : que vérifier sur Game Boy, Super Famicom, Famicom, Mega Drive et Neo Geo</title>
+      <link>https://gamekataban.com/blog/fr/2026-12-18-spotting-reproduction-cartridges.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/fr/2026-12-18-spotting-reproduction-cartridges.html</guid>
+      <description>Un jeu sorti seulement au Japon, en anglais ou au format NES, est une repro. Vérifiez code d'étiquette, « Made in Japan », vis de 3,8 mm et circuit.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Maharaja sur Famicom : le RPG d'aventure caché de Sunsoft et le code produit que nous n'avons pas pu confirmer</title>
       <link>https://gamekataban.com/blog/fr/2026-12-17-maharaja-famicom-import-guide.html</link>
