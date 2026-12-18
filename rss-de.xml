@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:06:08 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:58:50 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Route-16 Turbo: Sunsofts Famicom-Fortsetzung von 1985, die Sammlung von 2026 und wie du SS2-4900 findest</title>
+      <link>https://gamekataban.com/blog/de/2026-12-19-route16-turbo.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-19-route16-turbo.html</guid>
+      <description>Das Famicom-Modul von Route-16 Turbo (1985) ist SS2-4900 und erschien nur in Japan. Such den Code bei Suruga-ya. Dazu die Switch-Sammlung von 2026.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Reproduktionsmodule auf Fotos erkennen: Worauf du bei Game Boy, Super Famicom, Famicom, Mega Drive und Neo Geo achtest</title>
       <link>https://gamekataban.com/blog/de/2026-12-18-spotting-reproduction-cartridges.html</link>

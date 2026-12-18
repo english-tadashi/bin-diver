@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog para coleccionistas extranjeros que buscan videojuegos retro japoneses — guías de tiendas, cómo importar, y las historias detrás de los títulos.</description>
     <language>es-es</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:06:08 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:58:50 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-es.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Route-16 Turbo: la secuela de Sunsoft para Famicom de 1985, la colección de 2026 y cómo encontrar SS2-4900</title>
+      <link>https://gamekataban.com/blog/es/2026-12-19-route16-turbo.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-19-route16-turbo.html</guid>
+      <description>El cartucho de Famicom de Route-16 Turbo (1985) es SS2-4900 y solo se vendió en Japón. Busca el código en Suruga-ya. Y la colección de 2026 para Switch.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Cómo detectar un cartucho de reproducción por las fotos: qué mirar en Game Boy, Super Famicom, Famicom, Mega Drive y Neo Geo</title>
       <link>https://gamekataban.com/blog/es/2026-12-18-spotting-reproduction-cartridges.html</link>
