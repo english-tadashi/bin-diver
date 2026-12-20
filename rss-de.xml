@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Ein Blog für Sammler außerhalb Japans, die japanische Retro-Spiele suchen — Shop-Guides, Import-Anleitungen und die Geschichten hinter den Titeln.</description>
     <language>de-de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:28:20 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:40:31 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-de.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Leere Speicherbatterien in japanischen Modulen: welche Systeme betroffen sind, wie du es erkennst und was du den Verkäufer fragst</title>
+      <link>https://gamekataban.com/blog/de/2026-12-21-japanese-cartridge-save-battery-guide.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/de/2026-12-21-japanese-cartridge-save-battery-guide.html</guid>
+      <description>Japanische Angebote nennen eine leere Batterie 電池切れ oder セーブ不可, eine neue 電池交換済み; Suruga-ya garantiert sie nicht. Welche Systeme, was du fragst.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Rockman &amp; Forte: Mirai kara no Chousensha auf dem WonderSwan: der nur in Japan erschienene Handheld-Mega-Man, und wie du SWJ-BAN013 findest</title>
       <link>https://gamekataban.com/blog/de/2026-12-20-rockman-and-forte-mirai-kara-no-chousensha-wonderswan-swj-ban013.html</link>

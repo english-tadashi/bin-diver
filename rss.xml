@@ -5,8 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>A blog for overseas collectors hunting down Japanese retro games — shop guides, import how-tos, and the stories behind the titles.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:28:20 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:40:31 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Dead Save Batteries in Japanese Cartridges: Which Systems Are Affected, How to Tell, and What to Ask the Seller</title>
+      <link>https://gamekataban.com/blog/2026-12-21-japanese-cartridge-save-battery-guide.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/2026-12-21-japanese-cartridge-save-battery-guide.html</guid>
+      <description>Japanese listings mark a dead save battery as 電池切れ or セーブ不可, a new one as 電池交換済み, and Suruga-ya does not guarantee it. Which systems, and what to ask.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
 
     <item>
       <title>Rockman &amp; Forte: Mirai kara no Chousensha on WonderSwan: The Japan-Only Handheld Mega Man, and How to Find SWJ-BAN013</title>

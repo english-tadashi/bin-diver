@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>為海外收藏家打造的日本復古遊戲部落格——商店指南、進口教學，以及遊戲背後的故事。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:28:20 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:40:31 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-zh.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>日本卡帶的存檔電池沒電：哪些主機會受影響、怎麼分辨、該問賣家什麼</title>
+      <link>https://gamekataban.com/blog/zh/2026-12-21-japanese-cartridge-save-battery-guide.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/zh/2026-12-21-japanese-cartridge-save-battery-guide.html</guid>
+      <description>日本商品資訊寫 電池切れ、セーブ不可 表示電池沒電，電池交換済み 表示已換；駿河屋不保證電池。另說明哪些主機會受影響、該問賣家什麼。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>WonderSwan 版《洛克人與佛魯迪 來自未來的挑戰者》：只在日本發售的掌機洛克人，以及如何找到 SWJ-BAN013</title>
       <link>https://gamekataban.com/blog/zh/2026-12-20-rockman-and-forte-mirai-kara-no-chousensha-wonderswan-swj-ban013.html</link>

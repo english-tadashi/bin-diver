@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog para coleccionistas extranjeros que buscan videojuegos retro japoneses — guías de tiendas, cómo importar, y las historias detrás de los títulos.</description>
     <language>es-es</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:28:20 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:40:31 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-es.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Pilas de guardado agotadas en cartuchos japoneses: qué consolas se ven afectadas, cómo saberlo y qué preguntar al vendedor</title>
+      <link>https://gamekataban.com/blog/es/2026-12-21-japanese-cartridge-save-battery-guide.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-21-japanese-cartridge-save-battery-guide.html</guid>
+      <description>Los anuncios japoneses dicen 電池切れ o セーブ不可 si la pila murió y 電池交換済み si se cambió; Suruga-ya no la garantiza. Qué consolas y qué preguntar.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Rockman &amp; Forte: Mirai kara no Chousensha en WonderSwan: el Mega Man portátil solo japonés, y cómo encontrar SWJ-BAN013</title>
       <link>https://gamekataban.com/blog/es/2026-12-20-rockman-and-forte-mirai-kara-no-chousensha-wonderswan-swj-ban013.html</link>
