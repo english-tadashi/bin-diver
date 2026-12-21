@@ -7143,6 +7143,53 @@
   </url>
   <!-- ===== Kataban Lists ここまで ===== -->
 
+  <!-- ===== About（/about*.html・手書きのページ。ブロックは build_feeds.py の生成物） ===== -->
+
+  <url>
+    <loc>https://gamekataban.com/about.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/about-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/about-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gamekataban.com/about-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/about.html"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/about-zh.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/about-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/about-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gamekataban.com/about-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/about.html"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/about-ko.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/about-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/about-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gamekataban.com/about-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/about.html"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/about-es.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/about-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/about-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gamekataban.com/about-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/about.html"/>
+  </url>
+  <!-- ===== About ここまで ===== -->
+
   <!-- ===== 作品ページ（/games/・tools/build_games.py の生成物・en/zh/ko） ===== -->
 
   <url>
