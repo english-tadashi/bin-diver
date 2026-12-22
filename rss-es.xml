@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog para coleccionistas extranjeros que buscan videojuegos retro japoneses — guías de tiendas, cómo importar, y las historias detrás de los títulos.</description>
     <language>es-es</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:26:33 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:29:11 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-es.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Compré un juego de Switch en BOOKOFF: el estuche みほん vacío, la etiqueta de precio, la caja y el pago</title>
+      <link>https://gamekataban.com/blog/es/2026-12-23-buying-a-game-at-bookoff-mihon-sample-case.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-23-buying-a-game-at-bookoff-mihon-sample-case.html</guid>
+      <description>En BOOKOFF, el estuche de la estantería puede estar vacío: la etiqueta みほん (muestra) indica que lo lleves a caja, donde meten el juego. Qué vi y pagué.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Tales of Eternia: el juego que Norteamérica compró con el nombre de otro</title>
       <link>https://gamekataban.com/blog/es/2026-12-22-tales-of-eternia-remaster.html</link>
