@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog para coleccionistas extranjeros que buscan videojuegos retro japoneses — guías de tiendas, cómo importar, y las historias detrás de los títulos.</description>
     <language>es-es</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:56:57 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:05:54 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-es.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Klonoa: Moonlight Museum en WonderSwan: el Klonoa de puzles solo japonés, y cómo encontrar SWJ-BAN008</title>
+      <link>https://gamekataban.com/blog/es/2026-12-25-klonoa-moonlight-museum-wonderswan-swj-ban008.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-25-klonoa-moonlight-museum-wonderswan-swj-ban008.html</guid>
+      <description>El cartucho WonderSwan de Klonoa: Moonlight Museum (1999) es SWJ-BAN008, solo de Japón. Busca el código en Suruga-ya y Buyee. No está en Phantasy Reverie.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Twinkle Star Sprites en Sega Saturn: qué añade la versión de dos discos de ADK de 1997, cómo distinguirla de Neo Geo y Dreamcast, y T-37301G</title>
       <link>https://gamekataban.com/blog/es/2026-12-24-twinkle-star-sprites-sega-saturn-t-37301g.html</link>
