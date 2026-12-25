@@ -1786,6 +1786,21 @@ body.in-jp #klookbar{display:block}
    ★paint containment で枠の外へのはみ出しが切れるので、overflow-clip-margin で逃げを取る（カードと同じ考え）。
    ★付けるのは大きい2つだけ（375px で .howto 約1,450px・footer 約800px）。小さいもの（数字・対応機種・リンク 25〜120px）は得が無く、仮の高さとのずれで画面が跳ねるだけ。
    ★仮の高さは 375px の実寸から枠と余白を引いた値（auto なので一度描いた後は実寸を覚える）。 */
+/* 今週追加した作品（2026-12-25・中身は tools/just_added.py）。zh/ko は <html lang> で出し分ける */
+.justadded{ margin:28px 0 0; padding:16px; border:1px solid var(--line); background:var(--field); line-height:1.5; }
+.justadded h2{ font-family:inherit; font-size:1.15rem; margin:0 0 2px; }
+.justadded p{ margin:0; font-size:14px; color:var(--muted); }
+.justadded ul{ list-style:none; margin:10px 0 0; padding:0; }
+.justadded li{ border-top:1px solid var(--line); }
+.justadded li a{ display:block; min-height:44px; padding:10px 0; color:var(--ink); text-decoration:none; }
+.justadded li b{ display:block; font-size:16px; color:var(--tag); }
+.justadded li a > span{ font-size:14px; color:var(--muted); }
+.justadded .ja-more{ border-top:1px solid var(--line); padding-top:4px; }
+.justadded .ja-more a{ color:var(--tag); line-height:44px; }
+.justadded a:hover b,.justadded .ja-more a:hover{ text-decoration:underline; }
+.justadded a:focus-visible{ outline:3px solid var(--accent); outline-offset:1px; }
+.justadded .ja-zh,.justadded .ja-ko,html[lang="zh-Hant"] .justadded .ja-en,html[lang="ko"] .justadded .ja-en{ display:none; }
+html[lang="zh-Hant"] .justadded .ja-zh,html[lang="ko"] .justadded .ja-ko{ display:inline; }
 .wrap > .howto{ content-visibility:auto; contain-intrinsic-size:auto 1420px; overflow-clip-margin:24px; }
 .wrap > footer{ content-visibility:auto; contain-intrinsic-size:auto 745px; overflow-clip-margin:24px; }
 
@@ -2900,6 +2915,18 @@ header .lede .lede-sub{ font-weight:400; }
        最初の画面と最初の答えのあいだに、この部分の DOM・レイアウト・フッターのロゴ（<i> 574個）を作らないため。中身は1字も変えていない
        （tools/top_links.py などの書き換えも今までどおり効く）。差し込むのは下の kbBelow の「差し込み」（最初の答え・準備完了・スクロール・load の後など）。 -->
 <template id="kbBelow">
+  <!-- just-added -->
+  <section class="justadded" aria-labelledby="justAddedH">
+    <h2 id="justAddedH"><span class="ja-en">Just added this week</span><span class="ja-zh">本週新增</span><span class="ja-ko">이번 주 추가</span></h2>
+    <p><span class="ja-en">You can now find these by their English names.</span><span class="ja-zh">現在可以用英文名稱找到這些遊戲。</span><span class="ja-ko">이제 영어 이름으로 찾을 수 있는 게임입니다.</span></p>
+    <ul>
+      <li><a href="/?q=Shadow%20of%20the%20Colossus"><b>Shadow of the Colossus</b><span><span lang="ja">ワンダと巨像</span> &middot; PlayStation 2</span></a></li>
+      <li><a href="/?q=Little%20Samson"><b>Little Samson</b><span><span lang="ja">聖鈴伝説リックル</span> &middot; Famicom</span></a></li>
+      <li><a href="/?q=Jet%20Set%20Radio"><b>Jet Set Radio</b><span><span lang="ja">ジェット セット ラジオ</span> &middot; Dreamcast</span></a></li>
+    </ul>
+    <p class="ja-more"><a class="ja-en" href="/new/">See all recently added games &rarr;</a><a class="ja-zh" href="/new/zh/">查看所有新增的遊戲 &rarr;</a><a class="ja-ko" href="/new/ko/">추가된 게임 모두 보기 &rarr;</a></p>
+  </section>
+  <!-- /just-added -->
   <section class="howto" aria-label="What Kataban is and how to use it">
     <h2>What is Kataban?</h2>
     <p>Japanese games are labeled only in Japanese, and many were never sold outside Japan. Kataban (<em>kataban</em> means <em>product code</em> in Japanese) helps you find and buy them even if you can't read Japanese. Type a game's English name, and Kataban gives you its official Japanese title, the product code printed on the cartridge or disc, and links to buy it from Japan.</p>
