@@ -37,9 +37,18 @@ html.scan-first #locbar, html.scan-first .wrap{display:none}
 #scanOverlay.quick{align-items:flex-start;overflow:auto}
 #scanOverlay.quick .scanvidwrap, #scanOverlay.quick .scanhint, #scanOverlay.quick .scanmanual, #scanOverlay.quick #scanStart{display:none}
 #scanQuick:empty{display:none}
-/* 読めたが登録の無い番号（2026-10-19）: 型番の欄を目立たせる */
-#scanOverlay.miss .scancode{outline:2px solid var(--accent);outline-offset:4px}
-#scanOverlay.miss #scanMsg{color:var(--ink)}
+/* 読めたが登録の無い番号（2026-12-27）: 題名・型番で探す欄を主役にする。カメラは小さく残す（別の箱を続けて読める）。
+   説明と JAN の欄は隠す。キーボードが出ても欄に届くよう上寄せ・スクロール可。入力の文字は 16px（iPhone の自動拡大を防ぐ）。 */
+#scanMiss{display:none}
+#scanOverlay.miss{justify-content:flex-start;overflow:auto}
+#scanOverlay.miss .scanhint, #scanOverlay.miss .scanmanual:not(.scancode){display:none}
+#scanOverlay.miss .scanvidwrap{aspect-ratio:3/1}
+#scanOverlay.miss #scanMsg{color:var(--ink);font-size:14px;line-height:1.5}
+#scanOverlay.miss #scanMiss{display:block;margin:14px 2px 0;color:var(--ink)}
+#scanOverlay.miss #scanMiss b{font-size:17px}
+#scanOverlay.miss #scanMiss p{margin:4px 0 0;font-size:14px;line-height:1.5}
+#scanOverlay.miss #scanCode{font-size:16px;min-height:44px;border-color:var(--accent)}
+#scanOverlay.miss #scanCodeGo{font-size:15px;min-height:44px;background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 #scanQuick{margin-top:10px}
 /* 店頭モード（2026-10-19）: 「Are you in a shop in Japan?」と、カードの一番上の相場・値札の比較 */
 .shopask{border:2px solid var(--accent);background:var(--surface);padding:12px 14px;margin:0 0 14px}
@@ -153,7 +162,7 @@ header .lede .lede-sub { font-weight: 400; }
      ・/?q=（記事のリンク・検索から来た人）: ここ（<head>）ですぐ動かす＝最初の答えが早い（検索欄の後ろだと 4〜5秒遅れた）。
      ・それ以外（トップに直接・/?scan=1）: 検索欄の直後で動かす＝検索欄が早く出る（<head> で動かすと 1〜3秒遅れた）。
      中身は1か所（下の type="text/plain"・前のスクリプトと1字も違わない）。文字のまま置くだけなら解析の手間はほぼ無い。動かすのは window.__kbCatRun（1回だけ）。 -->
-<script>window.__kbMainSrc='/app/kb-main.js?v=6200c6e37d98';</script><!-- 2026-11-18（fast-first (b)）: 本体の場所。?v= は tools/kb_main_ver.py が書く -->
+<script>window.__kbMainSrc='/app/kb-main.js?v=aea770b9f2a6';</script><!-- 2026-11-18（fast-first (b)）: 本体の場所。?v= は tools/kb_main_ver.py が書く -->
 <script type="text/plain" id="kbCatSrc">
 /* カタログの先読み（2026-10-19・data-split）。manifest → catalog・検索の索引（index）（と /?scan=1 のときは jan）を、ページの描画と並べて取りに行く。
    受け取るのは本文の終わりの「カタログの読み込み」（window.__kbCat の Promise を待つ）。ここでは何も描かない。 */
@@ -946,7 +955,7 @@ window.KB_SHOP=(function(){
   // 2026-11-14: 検索画面の zh/ko 表示（こはさん決定・11/7 の英語固定を zh/ko だけ外す）。es/de/fr は英語のまま。
   //   ?hl=zh|ko（記事の検索欄から来たとき）→ ブログで選んだ言語 → ブラウザ の順で lang() が決める。
   const UIX={
-    zh:{buy:'購買這款遊戲',pr:'部分連結為聯盟行銷連結（PR）。',order:'依在日本可以直接購買的順序排列。',
+    zh:{buy:'購買這款遊戲',smMiss:'這個條碼（{j}）還不在我們的清單中，但遊戲可能找得到。',smHead:'用遊戲名稱或型號搜尋',smHelp:'請輸入英文名稱，或盒子上的英文字母和數字（例如 SLPS-00533）。',smPh:'英文名稱或型號',smBtn:'搜尋',smFound:'找到可能相符的遊戲。關閉這個畫面即可查看。',pr:'部分連結為聯盟行銷連結（PR）。',order:'依在日本可以直接購買的順序排列。',
       world:'寄送全球',wProxy:'代購・國際配送',wNoProxy:'這裡的 Buyee 搜尋使用日文名稱，可能會出現其他主機的版本。要完全一致，請用型號連結。',
       wJpNoProxy:'給海外買家——用日文名稱在 Buyee 搜尋',wJp:'給海外買家——需另付代購費',
       buyeeNote:'Buyee 收取固定 ¥500 手續費，另加日本國內運費（¥150&ndash;1,500）與國際運費&mdash;&mdash;國際運費要等商品送到 Buyee 倉庫後才會顯示。',
@@ -961,7 +970,7 @@ window.KB_SHOP=(function(){
       shelf0:'貨架位置',shelf:'貨架位置・假名順序',shelfNone:'這款遊戲沒有貨架提示&mdash;&mdash;我們沒有它的讀音資料，給錯貨架比不給更糟。',
       shelfTxt:'日本的店家依遊戲名稱的<i>讀音</i>排列。請找 <b class="gyo">{k}</b>{g}。',shelfGyo:'；貨架按行分區時，請找 <b class="gyo">{g}</b>',
       noCode:'沒有型號資料',qph:'遊戲名稱或13位條碼…',qAria:'用遊戲名稱、型號或13位條碼搜尋',noMatch:'找不到符合的結果。',zBar1:'這個條碼不在我們的清單中。我們只有部分遊戲的條碼。',zBar2:'請找盒子側邊或背面的型號（例如 SLPM-86023），或用遊戲名稱搜尋。',zBarBtn:'在樂天查詢這個條碼',zCode1:'找不到這個型號。',zCode2:'請確認盒子側邊或背面的型號，或用遊戲名稱搜尋。',zCodeSg:'在駿河屋搜尋這個型號',zCodeBy:'在 Buyee 搜尋這個型號',zLat1:'我們收錄日文名稱與官方英文名稱。',zLat2:'請試試名稱的一部分，或日文名稱。',zJa:'請試試名稱的一部分。副標題可以省略。',zKo:'我們沒有收錄韓文或中文名稱。請用日文或英文搜尋。',zElse:'請試試名稱的一部分、日文名稱、卡帶型號或發行商。',zTry:'試試「{c}」・{n} 筆結果',lnp:'可直接遊玩',lnpd:'幾乎沒有文字',lnm:'部分日文',lnmd:'選單等為日文',lnt:'文字量多',lntd:'需要看懂日文劇情',lnEst:'依遊戲類型推估',ft:'有英文玩家翻譯',ftdD:'玩家自製的非官方修正檔，原版光碟本身仍是日文',ftdC:'玩家自製的非官方修正檔，原版卡帶本身仍是日文',ftdG:'玩家自製的非官方修正檔，原版遊戲本身仍是日文',searchKey:'日文名稱・搜尋用關鍵字',locOut:'我在日本以外',locJp:'我在日本',myList:'我的清單',tag:'看懂日本遊戲貨架',lede:'輸入你想找的遊戲。',ledeSub:'取得日文名稱、可在貨架上找的卡帶型號，以及購買連結。日文或英文名稱都可以。'},
-    ko:{buy:'이 게임 구매하기',pr:'일부 링크는 제휴 링크(PR)입니다.',order:'일본에서 직접 살 수 있는 순서로 정렬했습니다.',
+    ko:{buy:'이 게임 구매하기',smMiss:'이 바코드({j})는 아직 목록에 없지만, 게임은 찾을 수도 있습니다.',smHead:'제목이나 품번으로 찾기',smHelp:'영어 제목이나 상자에 적힌 알파벳과 숫자(예: SLPS-00533)를 입력하세요.',smPh:'영어 제목 또는 품번',smBtn:'검색',smFound:'비슷한 게임을 찾았습니다. 이 화면을 닫으면 볼 수 있습니다.',pr:'일부 링크는 제휴 링크(PR)입니다.',order:'일본에서 직접 살 수 있는 순서로 정렬했습니다.',
       world:'해외 배송',wProxy:'구매 대행 · 해외 배송',wNoProxy:'여기서 Buyee 검색은 일본어 제목을 사용하므로 다른 기종 버전이 섞일 수 있습니다. 정확히 찾으려면 품번 링크를 쓰세요.',
       wJpNoProxy:'해외 구매자용 &mdash; 일본어 제목으로 Buyee 검색',wJp:'해외 구매자용 &mdash; 대행 수수료 추가',
       buyeeNote:'Buyee는 고정 수수료 ¥500에 일본 국내 배송비(¥150&ndash;1,500)와 국제 배송비가 추가됩니다. 국제 배송비는 상품이 Buyee 창고에 도착한 뒤에 표시됩니다.',
@@ -979,6 +988,20 @@ window.KB_SHOP=(function(){
   };
   // u(キー, 英語の元の文, 差し込み)。zh/ko に訳が無ければ英語の元の文をそのまま返す（英語の画面はバイト単位で変わらない）。
   function u(key,en,vars){ const l=lang(); let t=(UIX[l]&&UIX[l][key])||en; if(vars) for(const k in vars) t=t.split('{'+k+'}').join(vars[k]); return t; }
+  // 読めたが登録の無いバーコード（2026-12-27）: 題名か型番で探す道を、読み取り画面の中に出す。先行起動（__earlyScan）と本体の両方から呼ぶ。
+  //   j が空なら元の見た目に戻す（閉じたとき）。文は en・zh・ko（es は検索画面が英語のため英語）。
+  const SM={smMiss:'This barcode ({j}) isn\u2019t in our list yet, but we may still have the game.',smHead:'Search by title or product code',
+    smHelp:'Type the English title, or the letters and numbers on the box (for example SLPS-00533).',smPh:'Title or code',smBtn:'Search',
+    smFound:'We found a possible match. Close this screen to see it.'};
+  function scanText(k,vars){ return u(k,SM[k],vars); }
+  function scanMiss(j){
+    const g=id=>document.getElementById(id), ov=g('scanOverlay'), f=g('scanCode'), b=g('scanCodeGo'); if(!ov || !f || !b) return;
+    if(!j){ ov.classList.remove('miss'); f.placeholder='\u2026or the product code'; b.textContent='Search'; return; }
+    g('scanMsg').textContent=scanText('smMiss',{j:j});
+    g('scanMissHead').textContent=scanText('smHead'); g('scanMissHelp').textContent=scanText('smHelp');
+    f.placeholder=scanText('smPh'); b.textContent=scanText('smBtn');
+    ov.classList.add('miss');
+  }
   function locRead(){
     try{ const u=new URLSearchParams(location.search).get('loc'); if(u==='jp'||u==='out') return u; }catch(e){}
     try{ const s=localStorage.getItem('kataban_loc'); if(s==='jp'||s==='out') return s; }catch(e){}
@@ -1167,7 +1190,7 @@ window.KB_SHOP=(function(){
         ${order.filter(Boolean).join('\n\n      ')}
       </div>`;
   }
-  return {keys, enc, sgAf, sgCom, SG_AF, SG_UTM, SG_COM, buyeeLink, maintNote, buyBlock, lang, T, locRead, u};
+  return {keys, enc, sgAf, sgCom, SG_AF, SG_UTM, SG_COM, buyeeLink, maintNote, buyBlock, lang, T, scanText, scanMiss, locRead, u};
 })();
 window.__kbZkHead && window.__kbZkHead();   // 2026-11-18: 見出し・位置ボタン・My List・検索窓の zh/ko（ヘッダー直後の関数）
 </script>
@@ -3106,6 +3129,7 @@ header .lede .lede-sub{ font-weight:400; }
       <input id="scanJan" inputmode="numeric" autocomplete="off" placeholder="…or type the 13-digit JAN">
       <button type="button" id="scanGo">Look up</button>
     </div>
+    <div id="scanMiss"><b id="scanMissHead"></b><p id="scanMissHelp"></p></div>
     <div class="scanmanual scancode">
       <input id="scanCode" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Product code" placeholder="…or the product code">
       <button type="button" id="scanCodeGo">Search</button>
@@ -3168,9 +3192,8 @@ header .lede .lede-sub{ font-weight:400; }
   //   楽天からの推測（janFallback）は本体が動いてから出る（当たればふつうどおりページにカードを出す）。
   function miss(j){
     if(E.adopted) return;
-    msg.textContent='This barcode ('+j+') isn\u2019t in our catalog yet. Type the product code printed on the box (e.g. SLPS-00533) below.';
-    ov.classList.add('miss');
-    var f=document.getElementById('scanCode'); if(f){ try{ f.scrollIntoView({block:'nearest'}); }catch(e){} }
+    E.missJan=j;               // 本体の準備前に閉じられたときの記録用（下の closeBtn）
+    KB_SHOP.scanMiss(j);       // 2026-12-27: 題名・型番で探す案内（en・zh・ko）
   }
   function esc(s){ return String(s||'').replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   // 簡易カードのローマ字見出しと英訳（2026-10-27）: jan ファイルには入れず（読み取りの最初の読み込みを重くしない）、
@@ -3291,7 +3314,9 @@ header .lede .lede-sub{ font-weight:400; }
       if(res) res.scrollIntoView({block:'start'});
       return;
     }
-    E.closed=true; E.stopped=true; openGate(); ov.classList.remove('on'); document.documentElement.classList.remove('scan-first');
+    // 2026-12-27: 本体が動く前に閉じると jan_miss（janfbLog）が送られないので、ここで番号だけ送る
+    if(E.missJan){ try{ gtag('event','jan_miss',{ jan:E.missJan, method:'camera', rakuten_hit:'no', result:'closed', matched_platform:'', matched_title:'', matched_code:'' }); }catch(e){} }
+    E.closed=true; E.stopped=true; openGate(); KB_SHOP.scanMiss(''); ov.classList.remove('on'); document.documentElement.classList.remove('scan-first');
     try{ window.dispatchEvent(new Event('resize')); }catch(e){}   // 帯（#locbar）の高さを測り直させる
     if(E.stream) E.stream.getTracks().forEach(function(t){ t.stop(); });
     vid.srcObject=null;

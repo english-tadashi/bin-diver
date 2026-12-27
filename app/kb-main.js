@@ -3379,12 +3379,8 @@ function showByJan(raw){
         +'<b>Scan the barcode on the back of the box</b> — or type the product code printed on the box or cartridge.</div>';
     return false;
   }
-  results.innerHTML='<div class="state"><b>Scanned '+esc(jan)+'</b>'
-    +'This barcode isn\'t in our catalog — many games we list have no barcode on record. '
-    +'<b>Search by the product code</b> printed on the box, cartridge or disc '
-    +'(e.g. <span style="font-family:monospace">SLPS-</span>, '
-    +'<span style="font-family:monospace">SHVC-</span>, '
-    +'<span style="font-family:monospace">HAC-</span>) — type it in the scanner, or in the search box above.</div>';
+  // 2026-12-27: 型番だけでなく題名でも探せることを書く（zh/ko は訳）。読み取り画面の案内（KB_SHOP.scanMiss）と同じ文。
+  results.innerHTML='<div class="state"><b>'+esc(KB_SHOP.scanText('smMiss',{j:jan}))+'</b>'+esc(KB_SHOP.scanText('smHelp'))+'</div>';
   janFallback(jan);   // 2026-09-28: 楽天の商品名から作品を当てる（当たらなくても上の案内はそのまま残る）
   return false;
 }
@@ -3417,7 +3413,21 @@ function isProductJan(raw){
 /* JANFB_BEGIN */
 const JANFB_NOISE = /中古|新品|未開封|送料無料|箱説明書なし|表紙説明書なし|箱説なし|説明書なし|箱なし|ソフトのみ|ソフト単品|単品|video game|宅配便出荷|メール便OK|メール便|お取寄せ品|お取り寄せ|ネコポス|ゆうパケット|初回限定版|限定版|PlayStation the Best|the Best|ROMカートリッジ|ロムカセット|カートリッジ|ゲームソフト|ソフト|動作確認済み?|即納|あす楽/gi;
 // 商品名から機種を推定する。順番が大事（PS2 を PS より先、GBA を GB より先）。値は DATA の row[2]。
+// 2026-12-27: PS3 以降・Xbox などを先に足した。Xbox 360 の『007 ブラッドストーン』（4988601006743）の商品名に手がかりが無い扱いになり、
+//   PS3 版を「Probably this game」と出していた（11/29 の jan_miss）。機種が分かれば、その機種の行だけから選ぶ。
 const JANFB_PLAT = [
+  ['Xbox 360', /XBOX ?360/i],
+  ['Xbox One', /XBOX ?ONE/i],
+  ['Xbox', /XBOX(?! ?(360|ONE|Series))/i],
+  ['PlayStation 5', /\bPS5\b|(プレイステーション|PlayStation) ?5/i],
+  ['PlayStation 4', /\bPS4\b|(プレイステーション|PlayStation) ?4/i],
+  ['PlayStation 3', /\bPS3\b|(プレイステーション|PlayStation) ?3/i],
+  ['PlayStation Vita', /\bPS ?Vita\b|(プレイステーション|PlayStation) ?Vita/i],
+  ['Nintendo 3DS', /3DS/],
+  ['Nintendo Switch', /Nintendo ?Switch|ニンテンドースイッチ|\[Switch\]/i],
+  ['Wii U', /\bWii ?U\b/i],
+  ['WonderSwan', /ワンダースワン|WonderSwan/i],
+  ['Game Gear', /ゲームギア|GAME ?GEAR/i],
   ['Famicom', /\[FC\]|ファミコン|ファミリーコンピュータ|\bFC\b/],
   ['Super Famicom', /\[SFC\]|スーパーファミコン|\bSFC\b|スーファミ/],
   ['Game Boy Advance', /\[GBA\]|ゲームボーイアドバンス|\bGBA\b/],
@@ -3425,8 +3435,8 @@ const JANFB_PLAT = [
   ['Mega Drive', /\[MD\]|メガドライブ|\bMD\b/],
   ['PC Engine', /\[PCE\]|PCエンジン|\bPCE\b|\bPCD\b|CDロムロム/],
   ['PlayStation 2', /\[PS2\]|\bPS2\b|プレイステーション2|PlayStation 2/],
-  ['PSP', /\[PSP\]|\bPSP\b/],
-  ['PlayStation', /\[PS\]|\bPS\b|プレイステーション(?!2)|PlayStation(?! ?[2-5])/],
+  ['PSP', /\[PSP\]|\bPSP\b|プレイステーション・?ポータブル|PlayStation ?Portable/i],
+  ['PlayStation', /\[PS\]|\bPS\b|プレイステーション(?! ?([2-5]|Vita|ポータブル))|PlayStation(?! ?([2-5]|Vita|Portable))/i],
   ['Sega Saturn', /\[SS\]|セガサターン|\bSS\b/],
   ['Nintendo 64', /\bN64\b|NINTENDO ?64|任天堂64|ニンテンドー64/i],
   ['Nintendo DS', /\[NDS\]|\[DS\]|【DS】|\bNDS\b|ニンテンドーDS/],
@@ -3530,7 +3540,8 @@ async function janFallback(jan){
   const st=results.querySelector('.state');
   if(st) st.insertAdjacentHTML('beforeend','<p class="janfb-wait">Checking this barcode on Rakuten…</p>');
   try{ await rakutenLookup(jan); }catch(e){}
-  if(tok!==janfbToken) return 'stale';                 // 待っている間に別の JAN を読んだ
+  if(tok!==janfbToken){ janfbLog(jan,'stale',(typeof _rakNames!=='undefined' && _rakNames.get(jan)) || [],null); return 'stale'; }   // 2026-12-27: 続けて別の番号を読んだときも、前の番号を記録する
+                  // 待っている間に別の JAN を読んだ
   const names=(typeof _rakNames!=='undefined' && _rakNames.get(jan)) || [];
   const m=janfbMatch(names, DATA);
   janfbLog(jan, m.verdict, names, m);
@@ -3539,7 +3550,7 @@ async function janFallback(jan){
     // 機種の手がかりがある商品名だけ見せる（ゲーム以外の商品＝例: ビデオ は出さない）。
     if(wait) wait.outerHTML = (names.length && m.hint)
       ? `<p class="janfb-name">Rakuten lists this barcode as “${esc(names[0])}”, but we couldn't match it to a game in our catalog.</p>` : '';
-    if(overlay.classList.contains('on')) scanMsg.textContent='Scanned '+jan+' — not in catalog. Type the product code from the box below.';
+    if(overlay.classList.contains('on')) KB_SHOP.scanMiss(jan);
     return 'none';
   }
   const rows=janfbRows(m);
@@ -3555,6 +3566,8 @@ async function janFallback(jan){
       <p class="janfb-head">${head}</p>
     </div>`);
   lastScanHit=true;                                    // 閉じたときに検索欄へフォーカスを移さない
+  // 2026-12-27: 題名を打っている途中なら、画面を閉じない（打った文字が消えるため）。候補は後ろの結果の欄に出ている。
+  if(overlay.classList.contains('on') && scanCode.value.trim()){ scanMsg.textContent=KB_SHOP.scanText('smFound'); return m.verdict; }
   if(overlay.classList.contains('on')) closeScan();
   scrollToResult();
   return m.verdict;
@@ -3607,7 +3620,7 @@ function onDetected(text){
   if(!found) lastMissJan=j;
   if(found){ closeScan(); }
   else if(!isProductJan(text)){ scanMsg.textContent='That\'s the shop\'s price-tag barcode — scan the barcode on the back of the box.'; }
-  else { scanMsg.textContent='Scanned '+j+' — not in catalog. Type the product code from the box below.'; }
+  else KB_SHOP.scanMiss(j);
   return found;
 }
 
@@ -3668,7 +3681,7 @@ function closeScan(){
   try{ zxingReader && zxingReader.reset && zxingReader.reset(); }catch(e){}
   if(stream){ stream.getTracks().forEach(t=>t.stop()); stream=null; }
   video.srcObject=null;
-  overlay.classList.remove('on','miss');
+  overlay.classList.remove('on'); KB_SHOP.scanMiss('');
   // 後回しにしていた検索ページを出す（/?scan=1）。結果を出して閉じたときは、隠れている間に効かなかった結果への移動をここでやり直す。
   const wasScanFirst = document.documentElement.classList.contains('scan-first');
   document.documentElement.classList.remove('scan-first');
@@ -3716,7 +3729,7 @@ function scanManual(){
   if(found) closeScan();
   // 2026-10-19: 外れたときの案内を読み取り画面にも出す（結果の欄は画面の後ろに隠れている）。文言は onDetected と同じ。
   else if(!isProductJan(scanJan.value)) scanMsg.textContent='That isn\'t a valid product barcode number — check the 13 digits under the barcode on the back of the box.';
-  else scanMsg.textContent='Scanned '+scanJan.value.replace(/\D/g,'')+' — not in catalog. Type the product code from the box below.';
+  else KB_SHOP.scanMiss(scanJan.value.replace(/\D/g,''));
 }
 scanGo.addEventListener('click',scanManual);
 scanJan.addEventListener('keydown',e=>{ if(e.key==='Enter') scanManual(); });
@@ -3725,10 +3738,11 @@ function scanCodeSearch(){
   const v=scanCode.value.trim();
   if(!v){ scanCode.focus(); return; }
   q.value=v; plat.value='All'; pubReset(); year.value='All';
-  scanLog('read',{method:'code'});
+  scanLog('read',{method: overlay.classList.contains('miss') ? 'code_after_miss' : 'code'});   // 2026-12-27: 番号が無かったあとに題名・型番で探した数を分ける
   lastScanHit=true;            // 閉じたときに検索欄へフォーカスを移さない（キーボードを出さない）
   closeScan(); scanCode.value='';
   run();
+  logSearch();                 // 2026-12-27: 読み取り画面から探した語も、検索欄と同じく記録する（0件の語が分かる）
   results.scrollIntoView({behavior:'smooth',block:'start'});
 }
 scanCodeGo.addEventListener('click',scanCodeSearch);
