@@ -2939,13 +2939,38 @@ header .lede .lede-sub{ font-weight:400; }
        （tools/top_links.py などの書き換えも今までどおり効く）。差し込むのは下の kbBelow の「差し込み」（最初の答え・準備完了・スクロール・load の後など）。 -->
 <template id="kbBelow">
   <!-- showcase -->
-  <section class="justadded" aria-labelledby="showcaseH">
+<style>
+.swbox{ padding:20px 16px; border:2px solid #ffb627; border-radius:10px; background:linear-gradient(160deg,#2b1650 0%,#1a1033 60%,#140d24 100%); box-shadow:0 0 24px rgba(255,182,39,.18); }
+.swbox h2{ font-size:1.5rem; line-height:1.2; color:#fff; margin:0 0 4px; }
+.swbox p.sw-lead{ font-size:15px; color:var(--ink); }
+.swbox p.sw-date{ margin-top:4px; font-size:14px; color:#ffb627; }
+.swbox ul{ margin:14px 0 0; }
+.swbox li{ border:0; } .swbox li > span{ width:100%; }
+.swbox li a{ padding:0; }
+.swbox li a > .sw-t{ display:block; min-width:0; color:var(--ink); }
+.swbox li b{ font-size:17px; line-height:1.3; }
+.swbox .sw-jp{ display:block; font-size:14px; color:var(--ink); }
+.swbox .sw-yen{ display:block; font-size:22px; font-weight:700; line-height:1.3; color:#ffb627; }
+.swbox img{ display:block; width:100%; height:auto; border-radius:6px; }
+.swbox .ja-more{ border:0; padding:0; margin-top:16px; }
+.swbox .ja-more a{ min-height:48px; padding:12px 16px; border-radius:6px; background:#ffb627; color:#140d24; font-size:16px; font-weight:700; line-height:24px; text-align:center; text-decoration:none; }
+.swbox .ja-more a.ja-en,html[lang="zh-Hant"] .swbox .ja-more a.ja-zh,html[lang="ko"] .swbox .ja-more a.ja-ko{ display:block; }
+html[lang="zh-Hant"] .swbox .ja-more a.ja-en,html[lang="ko"] .swbox .ja-more a.ja-en{ display:none; }
+.swbox .sw-hero{ display:block; margin-top:14px; }
+.swbox li{ border-top:1px solid #4a3a78; } .swbox li:first-child{ border-top:0; }
+.swbox li a{ display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 0; }
+.swbox .sw-yen{ flex:none; }
+@media (min-width:640px){ .swbox .ja-more a{ max-width:360px; margin:0 auto; } }
+</style>
+  <section class="justadded swbox" aria-labelledby="showcaseH">
     <h2 id="showcaseH"><span class="ja-en">Akihabara Showcase Watch</span><span class="ja-zh">秋葉原櫥窗觀察</span><span class="ja-ko">아키하바라 진열장 관찰</span></h2>
-    <p><span class="ja-en">Rare games and consoles in Akihabara’s glass cases &middot; December 27, 2026</span><span class="ja-zh">秋葉原玻璃櫃裡的稀有遊戲與主機 &middot; 2026年12月27日</span><span class="ja-ko">아키하바라 진열장 속 희귀 게임과 게임기 &middot; 2026년 12월 27일</span></p>
+    <p class="sw-lead"><span class="ja-en">Rare games and consoles in Akihabara’s glass cases</span><span class="ja-zh">秋葉原玻璃櫃裡的稀有遊戲與主機</span><span class="ja-ko">아키하바라 진열장 속 희귀 게임과 게임기</span></p>
+    <p class="sw-date"><span class="ja-en">Updated December 27, 2026</span><span class="ja-zh">更新：2026年12月27日</span><span class="ja-ko">업데이트 2026년 12월 27일</span></p>
+    <span class="ja-en"><a class="sw-hero" href="/showcase/"><img src="/showcase/images/top-case-2026-12-27.webp" width="860" height="430" alt="Famicom games with price tags in a glass case at Super Potato" loading="lazy" decoding="async"></a></span><span class="ja-zh"><a class="sw-hero" href="/showcase/zh/"><img src="/showcase/images/top-case-2026-12-27.webp" width="860" height="430" alt="Super Potato 玻璃櫃裡標著價格的 Famicom 遊戲" loading="lazy" decoding="async"></a></span><span class="ja-ko"><a class="sw-hero" href="/showcase/ko/"><img src="/showcase/images/top-case-2026-12-27.webp" width="860" height="430" alt="슈퍼 포테토 진열장 속 가격표가 붙은 패미컴 게임" loading="lazy" decoding="async"></a></span>
     <ul>
-      <li><span class="ja-en"><a href="/showcase/"><b>Recca</b><span><span lang="ja">サマーカーニバル’92 烈火</span> &middot; ¥660,000</span></a></span><span class="ja-zh"><a href="/showcase/zh/"><b>Recca</b><span><span lang="ja">サマーカーニバル’92 烈火</span> &middot; ¥660,000</span></a></span><span class="ja-ko"><a href="/showcase/ko/"><b>Recca</b><span><span lang="ja">サマーカーニバル’92 烈火</span> &middot; ¥660,000</span></a></span></li>
-      <li><span class="ja-en"><a href="/showcase/"><b>Snow Bros.</b><span><span lang="ja">スノーブラザーズ</span> &middot; ¥437,800</span></a></span><span class="ja-zh"><a href="/showcase/zh/"><b>Snow Bros.</b><span><span lang="ja">スノーブラザーズ</span> &middot; ¥437,800</span></a></span><span class="ja-ko"><a href="/showcase/ko/"><b>Snow Bros.</b><span><span lang="ja">スノーブラザーズ</span> &middot; ¥437,800</span></a></span></li>
-      <li><span class="ja-en"><a href="/showcase/"><b>Comix Zone</b><span><span lang="ja">コミックスゾーン</span> &middot; ¥328,000</span></a></span><span class="ja-zh"><a href="/showcase/zh/"><b>Comix Zone</b><span><span lang="ja">コミックスゾーン</span> &middot; ¥328,000</span></a></span><span class="ja-ko"><a href="/showcase/ko/"><b>Comix Zone</b><span><span lang="ja">コミックスゾーン</span> &middot; ¥328,000</span></a></span></li>
+      <li><span class="ja-en"><a href="/showcase/"><span class="sw-t"><b>Recca</b><span class="sw-jp" lang="ja">サマーカーニバル’92 烈火</span></span><span class="sw-yen">¥660,000</span></a></span><span class="ja-zh"><a href="/showcase/zh/"><span class="sw-t"><b>Recca</b><span class="sw-jp" lang="ja">サマーカーニバル’92 烈火</span></span><span class="sw-yen">¥660,000</span></a></span><span class="ja-ko"><a href="/showcase/ko/"><span class="sw-t"><b>Recca</b><span class="sw-jp" lang="ja">サマーカーニバル’92 烈火</span></span><span class="sw-yen">¥660,000</span></a></span></li>
+      <li><span class="ja-en"><a href="/showcase/"><span class="sw-t"><b>Snow Bros.</b><span class="sw-jp" lang="ja">スノーブラザーズ</span></span><span class="sw-yen">¥437,800</span></a></span><span class="ja-zh"><a href="/showcase/zh/"><span class="sw-t"><b>Snow Bros.</b><span class="sw-jp" lang="ja">スノーブラザーズ</span></span><span class="sw-yen">¥437,800</span></a></span><span class="ja-ko"><a href="/showcase/ko/"><span class="sw-t"><b>Snow Bros.</b><span class="sw-jp" lang="ja">スノーブラザーズ</span></span><span class="sw-yen">¥437,800</span></a></span></li>
+      <li><span class="ja-en"><a href="/showcase/"><span class="sw-t"><b>Comix Zone</b><span class="sw-jp" lang="ja">コミックスゾーン</span></span><span class="sw-yen">¥328,000</span></a></span><span class="ja-zh"><a href="/showcase/zh/"><span class="sw-t"><b>Comix Zone</b><span class="sw-jp" lang="ja">コミックスゾーン</span></span><span class="sw-yen">¥328,000</span></a></span><span class="ja-ko"><a href="/showcase/ko/"><span class="sw-t"><b>Comix Zone</b><span class="sw-jp" lang="ja">コミックスゾーン</span></span><span class="sw-yen">¥328,000</span></a></span></li>
     </ul>
     <p class="ja-more"><a class="ja-en" href="/showcase/">See all the photos and prices &rarr;</a><a class="ja-zh" href="/showcase/zh/">查看所有照片與價格 &rarr;</a><a class="ja-ko" href="/showcase/ko/">사진과 가격 모두 보기 &rarr;</a></p>
   </section>
