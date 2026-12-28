@@ -69,12 +69,13 @@
       </div>
 
       <div class="prose">
-        <p>You have bought a Japanese cartridge and it is home with you. Two things go wrong with old cartridges more than anything else: the game will not start because the contacts are dirty, or it starts but forgets your save because the battery inside has run down. This guide covers what you can do yourself, what you need, and when it is easier to let a shop do it. It is about fixing a game you already own; for what to check before you buy, see our guide to dead save batteries, out on 21 December 2026.</p>
+        <p>You have bought a Japanese cartridge and it is home with you. Two things go wrong with old cartridges more than anything else: the game will not start because the contacts are dirty, or it starts but forgets your save because the battery inside has run down. This guide covers what you can do yourself, what you need, and when it is easier to let a shop do it. It also covers what to check, and what to ask a Japanese seller, before you buy a cartridge with a save.</p>
         <ul class="checklist">
           <li><strong>Game will not start:</strong> clean the contacts with isopropyl alcohol and a cotton swab; do not blow into the cartridge</li>
           <li><strong>Save is forgotten:</strong> the battery needs replacing, and replacing it erases the old save</li>
           <li><strong>Doing it yourself:</strong> a security bit to open the shell, a battery with solder tabs, and usually a soldering iron</li>
           <li><strong>Not doing it yourself:</strong> Japanese repair shops replace batteries, and many listings say <span class="jp">電池交換済み</span> (battery replaced)</li>
+          <li><strong>Before you buy:</strong> ask whether the save survives switching off</li>
         </ul>
         <h2>Why shouldn&#8217;t you blow into a cartridge?</h2>
         <p>Because your breath is wet. Epilogue, which makes cartridge readers for Game Boy and Super Nintendo games, says blowing &#8220;moves dust around and adds moisture from your breath&#8221;. iFixit says the same moisture promotes corrosion, and that Nintendo&#8217;s own troubleshooting page for NES Game Paks was updated to tell players not to blow into their Game Paks or systems. The habit seemed to work, iFixit explains, because taking the cartridge out and putting it back in made a better contact; the blowing itself did nothing for dirty or corroded contacts.</p>
@@ -87,6 +88,24 @@
           <li>If the contacts are oxidised and alcohol is not enough, both sources name DeoxIT, a contact cleaner. Epilogue adds that it leaves a thin film that slows the contacts from oxidising again.</li>
         </ul>
         <p>Epilogue also suggests a soft white vinyl eraser for visibly corroded contacts, used sparingly because it removes some of the gold, and never a pink pencil eraser. That advice is Epilogue&#8217;s alone; we did not find a second source for it.</p>
+        <h2>Why do old cartridges lose their saves?</h2>
+        <p>Japanese Wikipedia explains the design: the save sits in SRAM, which keeps its data only while power reaches it, so the cartridge carries a battery, usually a coin-shaped lithium cell, that feeds the SRAM while the console is off. It gives the battery&#8217;s life as a few years, extended by the time the game spends switched on, because the console powers the chip while it runs. Once the battery is dead, the save is not kept. English Wikipedia&#8217;s article on saved games describes the same battery-backed memory inside cartridges.</p>
+        <p>Epilogue, which makes a cartridge reader for Game Boy and Super Nintendo games, puts it plainly: for games with battery-backed saves on Game Boy, Game Boy Color and SNES cartridges, &#8220;a dead battery means saves won&#8217;t persist&#8221;, and original batteries from the 1990s &#8220;are well past their expected lifespan&#8221;.</p>
+        <h2>Which systems are affected?</h2>
+        <div class="tablewrap">
+        <table class="card-table">
+        <thead><tr><th>System</th><th>Battery saves?</th><th>Sources</th></tr></thead>
+        <tbody>
+        <tr><td data-label="System">Famicom</td><td data-label="Battery saves?">Yes, in games that save: Japanese Wikipedia dates the first Famicom game with a battery save to 1987 and says it spread mainly through RPGs</td><td data-label="Sources">Japanese Wikipedia; English Wikipedia</td></tr>
+        <tr><td data-label="System">Super Famicom</td><td data-label="Battery saves?">Yes, in games that save</td><td data-label="Sources">Japanese Wikipedia; Epilogue</td></tr>
+        <tr><td data-label="System">Game Boy, Game Boy Color</td><td data-label="Battery saves?">Yes, in many games; games with a clock use the battery for that too</td><td data-label="Sources">Japanese Wikipedia; Epilogue</td></tr>
+        <tr><td data-label="System">Game Boy Advance</td><td data-label="Battery saves?">Mixed: some games use a battery, later ones save to flash or EEPROM without one</td><td data-label="Sources">Japanese Wikipedia; Epilogue</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>Two details matter. On the Famicom, Japanese Wikipedia says many battery-saving cartridges must be switched off while holding the reset button, or the save can be corrupted; the Super Famicom does not need this. And games with a built-in clock, which appeared from the late 1990s, use more power when the clock and the save share one battery, so Japanese Wikipedia says their saves tend to last less long. Epilogue&#8217;s clock page describes the same chip, used for day-and-night cycles and daily events.</p>
+        <p>We did not find two sources for other cartridge systems, such as the Mega Drive, so they are not in the table.</p>
+
         <h2>Which battery does each system use?</h2>
         <p>A lithium coin cell, but not the same size everywhere, so read the code printed on the old battery before you buy a new one. Epilogue says that on Game Boy boards the type is also printed on the board above the battery. Here is what our sources name:</p>
         <div class="tablewrap">
@@ -115,6 +134,29 @@
         <p>Yes. Epilogue notes that many retro game shops offer battery replacement, and in Japan it is a listed service. Otakaraou replaces batteries in Famicom, Super Famicom, Game Boy, Game Boy Color, Game Boy Advance and Nintendo 64 games by post only, at 1,000 yen per game including labour and tax (as of 8 November 2026), and says it does not guarantee the save. Game Repair Kobo&#8217;s Tenjin Chikagai shop lists Game Boy cartridge battery replacement from 3,000 yen (as of 8 November 2026). Both are domestic services, so from outside Japan you would need a Japanese address or a proxy to send the cartridge in and back.</p>
         <p>The simpler route from abroad is to buy a copy that already has a new battery. Japanese sellers mark these <span class="jp">電池交換済み</span> or <span class="jp">セーブ電池交換済み</span>, and Otakaraou&#8217;s own shop lets buyers add battery replacement as an option on some games.</p>
         <p>Avoid listings marked <span class="jp">ジャンク</span> (junk) if you want a working save: they are sold as-is, with no promise that the game starts, let alone saves. For more on the word, see our <a href="/blog/2026-08-22-glossary-junk.html">junk guide</a>.</p>
+        <h2>How can you tell whether the save battery is dead?</h2>
+        <p>From a listing, you cannot, unless the seller says. Japanese sellers often do: on 30 October 2026, the first hundred Buyee results for <span class="jp">セーブ不可 ゲームボーイ</span> and <span class="jp">電池交換済み スーパーファミコン</span> were nearly all games, with titles such as &#8220;battery dead, cannot save&#8221; and &#8220;save battery replaced&#8221; written in Japanese. These are the words to look for:</p>
+        <div class="tablewrap">
+        <table class="card-table">
+        <thead><tr><th>Japanese</th><th>Reading</th><th>Meaning</th></tr></thead>
+        <tbody>
+        <tr><td data-label="Japanese"><span class="jp">電池切れ</span></td><td data-label="Reading">denchi-gire</td><td data-label="Meaning">Battery dead</td></tr>
+        <tr><td data-label="Japanese"><span class="jp">セーブ不可</span></td><td data-label="Reading">s&#275;bu fuka</td><td data-label="Meaning">Cannot save</td></tr>
+        <tr><td data-label="Japanese"><span class="jp">電池交換済み</span> / <span class="jp">セーブ電池交換済み</span></td><td data-label="Reading">denchi k&#333;kan-zumi</td><td data-label="Meaning">(Save) battery replaced</td></tr>
+        <tr><td data-label="Japanese"><span class="jp">セーブ確認済み</span></td><td data-label="Reading">s&#275;bu kakunin-zumi</td><td data-label="Meaning">Saving checked</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>Once you have the game, test it: save, switch off, switch on again and see whether the save is still there. Japanese Wikipedia adds that many games, when a save fails, warn that the cartridge battery is running low, and that the manuals do not mention it, so it can look like a bug. Epilogue describes measuring the battery with a multimeter, but that means opening the cartridge.</p>
+        <h2>What do Japanese shops promise about the battery?</h2>
+        <p>Not the battery. Suruga-ya&#8217;s used-item standards say there is no guarantee of the remaining charge in a game&#8217;s backup battery, that saving is not guaranteed either for Game Boy Advance games that save to flash, and that batteries of every kind are consumable parts it does not take back or exchange. Our <a href="/blog/2026-09-16-glossary-condition-rank.html">condition rank guide</a> notes the same for sealed copies: unopened does not mean the battery is fresh.</p>
+        <h2>What do you ask the seller?</h2>
+        <p>If the game&#8217;s save matters to you, ask before you bid, wherever the marketplace lets you message the seller:</p>
+        <ul>
+          <li><span class="jp">電源を切ったあとも、セーブデータは残りますか？</span> &mdash; Does the save data stay after the power is switched off?</li>
+          <li><span class="jp">セーブ用の電池は交換済みですか？</span> &mdash; Has the save battery been replaced?</li>
+        </ul>
+
         <h2>Where can you buy a battery-replaced copy or the parts?</h2>
         <p>On 8 November 2026, Buyee showed 2,412 results for <span class="jp">電池交換済み スーパーファミコン</span> and 2,719 for <span class="jp">電池交換済み ゲームボーイ</span>, and eBay showed 79 results for CR2032 solder tabs and 604 for 3.8&#160;mm security bits. Buyee&#8217;s search also matches listings that contain only some of the words, so read each title.</p>
         <p>To find a battery-replaced copy of one particular game, look up its Japanese title on Kataban first, then search Buyee for that title followed by <span class="jp">電池交換済み</span>. For example, Kataban gives the Japanese title of <em>Pok&eacute;mon Red</em>, a Game Boy game that saves to a battery, as <span class="jp">ポケットモンスター 赤</span>, so the Buyee search is <span class="jp">ポケットモンスター 赤 電池交換済み</span>. On 8 November 2026, that search returned 77 listings, 34 of them this game on its own.</p>
@@ -141,6 +183,12 @@
             <li>Game Repair Kobo Tenjin Chikagai, <a target="_blank" rel="noopener" href="https://game-repair-factory.com/diary/81148/"><span class="jp">ゲームボーイソフトの電池交換は基本的にデータが消えます！注意点まとめ</span></a> &mdash; <span class="jp">基本的にセーブデータは消えます</span>; the battery holds the save, so the data is lost the moment it is removed; Game Boy cartridges from 3,000 yen (checked 8 November 2026)</li>
             <li>Wikipedia (ja), <a target="_blank" rel="noopener" href="https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97">&#8220;<span class="jp">バッテリーバックアップ</span>&#8221;</a> &mdash; replacement by the user is not recommended and in principle goes to the maker; removing the battery to replace it erases the save (checked 8 November 2026)</li>
             <li>Buyee and eBay, searched 8 November 2026 in a desktop browser: Buyee <span class="jp">電池交換済み スーパーファミコン</span> 2,412 results, <span class="jp">電池交換済み ゲームボーイ</span> 2,719; eBay CR2032 solder tabs 79, 3.8mm security bit 604; Buyee <span class="jp">ポケットモンスター 赤 電池交換済み</span> 77 results, 34 of them <em>Pok&eacute;mon Red</em> on its own (not counting lots with other games, Game Boy Advance titles or the North American version)</li>
+            <li>Wikipedia (ja), <a target="_blank" rel="noopener" href="https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97">&#8220;<span class="jp">バッテリーバックアップ</span>&#8221;</a> &mdash; SRAM kept by a battery; cartridges usually use a coin-shaped lithium cell lasting a few years plus play time; when it dies the save is not kept, and removing it to replace it erases the save; replacement by the maker recommended; first Famicom game with battery backup 1987, mainly RPGs; Famicom cartridges switched off while holding reset, not needed on the Super Famicom; clock games from the late 1990s hold saves for shorter; many games warn that the cartridge battery is low; Nintendo 64 and Game Boy Advance titles mix battery backup and non-volatile memory (checked 30 October 2026)</li>
+            <li>Wikipedia (en), <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Saved_game">&#8220;Saved game&#8221;</a> &mdash; for cartridge-based console games such as <em>The Legend of Zelda</em> (1987) and <em>Kirby&#8217;s Adventure</em> (1993), saved games were stored in battery-backed RAM on the cartridge (checked 30 October 2026)</li>
+            <li>Epilogue, <a target="_blank" rel="noopener" href="https://www.epilogue.co/support/cartridges/measuring-battery">&#8220;Measuring Cartridge Battery&#8221;</a> &mdash; many Game Boy cartridges rely on batteries to keep save data; later GBA games use EEPROM or flash, which needs no battery; CR1616 or CR2025 cells; replacement needs soldering skills or tabbed batteries; many retro game shops offer replacement; original batteries from the 90s are well past their expected lifespan (checked 30 October 2026)</li>
+            <li>Epilogue, <a target="_blank" rel="noopener" href="https://www.epilogue.co/support/troubleshooting/save-not-loading">&#8220;Save File Not Loading&#8221;</a> &mdash; &#8220;For games with battery-backed saves (GB, GBC, and SNES cartridges): A dead battery means saves won&#8217;t persist&#8221;; and <a target="_blank" rel="noopener" href="https://www.epilogue.co/support/playing-games/real-time-clock">&#8220;Real-Time Clock (RTC) Games&#8221;</a> &mdash; some cartridges include a clock chip for day/night cycles and daily events (checked 30 October 2026)</li>
+            <li>Suruga-ya, <a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/man/customer_guide/used_item_policy.html"><span class="jp">中古商品販売基準について</span></a> &mdash; <span class="jp">バックアップバッテリーを使用しているゲームソフトのバックアップバッテリーにつきましては、残量の保証はございません。</span> Flash-saving Game Boy Advance games: saving not guaranteed; batteries are consumable parts, not returned or exchanged (checked 30 October 2026)</li>
+            <li>Buyee, searched 30 October 2026 in a desktop browser: <span class="jp">セーブ不可 ゲームボーイ</span> 253 results and <span class="jp">電池交換済み スーパーファミコン</span> 2,474, with 98 of the first 100 being games in each; Buyee&#8217;s search also matches listings that contain only some of the words</li>
           </ul>
         </div>
       </div>

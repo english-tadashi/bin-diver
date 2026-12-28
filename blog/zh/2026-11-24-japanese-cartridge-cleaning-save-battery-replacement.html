@@ -70,12 +70,13 @@
       </div>
 
       <div class="prose">
-        <p>你買了日本卡帶，東西也已經到手。舊卡帶最常出的問題有兩種：接點髒了，所以開不了機；或是能開機，但裡面的電池沒電了，所以記不住存檔。本文說明哪些事可以自己做、需要什麼，以及什麼時候交給店家比較省事。這篇講的是修好已經到手的遊戲；買之前要確認什麼，請看我們2026年12月21日刊出的存檔電池沒電指南。</p>
+        <p>你買了日本卡帶，東西也已經到手。舊卡帶最常出的問題有兩種：接點髒了，所以開不了機；或是能開機，但裡面的電池沒電了，所以記不住存檔。本文說明哪些事可以自己做、需要什麼，以及什麼時候交給店家比較省事。文中也說明，買能存檔的卡帶之前該確認什麼、該問日本賣家什麼。</p>
         <ul class="checklist">
           <li><strong>開不了機：</strong>用異丙醇和棉花棒清潔接點；不要往卡帶裡吹氣</li>
           <li><strong>存檔記不住：</strong>需要換電池，而換電池會清掉舊存檔</li>
           <li><strong>自己換：</strong>打開外殼用的特殊螺絲起子頭、帶焊片的電池，通常還要一支烙鐵</li>
           <li><strong>不自己換：</strong>日本的維修店會換電池，很多商品也標示 <span class="jp">電池交換済み</span>（已換電池）</li>
+          <li><strong>買之前：</strong>問清楚關機後存檔會不會留下來</li>
         </ul>
         <h2>為什麼不該往卡帶裡吹氣？</h2>
         <p>因為呼出的氣是濕的。製作 Game Boy 與 Super Nintendo 卡帶讀取器的 Epilogue 說，吹氣 &#8220;moves dust around and adds moisture from your breath&#8221;（只會把灰塵吹來吹去，還帶進呼氣中的水氣）。iFixit 也說這些水氣會促進腐蝕，並提到任天堂自己的 NES 卡帶（Game Pak）疑難排解頁面後來改成提醒玩家不要往卡帶或主機裡吹氣。iFixit 解釋，這個習慣看起來有用，是因為把卡帶拔出來再插回去讓接觸變好；吹氣本身對髒污或腐蝕的接點沒有幫助。</p>
@@ -88,6 +89,24 @@
           <li>如果接點已經氧化，光用酒精擦不掉，兩個出處都提到接點清潔劑 DeoxIT。Epilogue 補充說，它會留下一層薄膜，減緩接點再次氧化。</li>
         </ul>
         <p>Epilogue 也建議，對看得出腐蝕的接點可以用柔軟的白色塑膠橡皮擦，但要少用，因為會磨掉一些鍍金；絕對不要用粉紅色的鉛筆橡皮擦。這項建議只有 Epilogue 提出，我們沒有找到第二個出處。</p>
+        <h2>為什麼舊卡帶會丟失存檔？</h2>
+        <p>日文維基百科說明了這個設計：存檔放在 SRAM，只有通電時才能保存資料，所以卡帶裡裝了電池（通常是鈕扣型鋰電池），在主機關機時為 SRAM 供電。它說電池壽命約數年，再加上遊戲開機的時間，因為主機運作時會由主機供電。電池沒電後，存檔就保不住。英文維基百科的存檔條目也描述了卡帶內這種靠電池維持的記憶體。</p>
+        <p>製作 Game Boy 與 Super Nintendo 卡帶讀取器的 Epilogue 說得很直接：Game Boy、Game Boy Color 與 SNES 卡帶中靠電池存檔的遊戲，&#8220;a dead battery means saves won&#8217;t persist&#8221;（電池沒電，存檔就留不住），而1990年代的原裝電池 &#8220;are well past their expected lifespan&#8221;（早已超過預期壽命）。</p>
+        <h2>哪些主機會受影響？</h2>
+        <div class="tablewrap">
+        <table class="card-table">
+        <thead><tr><th>主機</th><th>是否靠電池存檔？</th><th>出處</th></tr></thead>
+        <tbody>
+        <tr><td data-label="主機">紅白機</td><td data-label="是否靠電池存檔？">能存檔的遊戲是：日文維基百科說紅白機第一款電池存檔遊戲出現在1987年，之後主要在 RPG 普及</td><td data-label="出處">日文維基百科；英文維基百科</td></tr>
+        <tr><td data-label="主機">超級任天堂</td><td data-label="是否靠電池存檔？">能存檔的遊戲是</td><td data-label="出處">日文維基百科；Epilogue</td></tr>
+        <tr><td data-label="主機">Game Boy、Game Boy Color</td><td data-label="是否靠電池存檔？">很多遊戲是；有時鐘的遊戲也靠電池走時</td><td data-label="出處">日文維基百科；Epilogue</td></tr>
+        <tr><td data-label="主機">Game Boy Advance</td><td data-label="是否靠電池存檔？">兩種都有：部分遊戲用電池，後期的存在快閃記憶體或 EEPROM，不需要電池</td><td data-label="出處">日文維基百科；Epilogue</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>有兩個細節要注意。紅白機方面，日文維基百科說很多電池存檔的卡帶要按著重置鍵關機，否則存檔可能損壞；超級任天堂不需要這樣做。另外，1990年代後期出現的內建時鐘遊戲，如果時鐘和存檔共用一顆電池，耗電較多，日文維基百科說存檔保存的時間往往較短。Epilogue 的時鐘頁面也描述了這種用於日夜循環與每日事件的晶片。</p>
+        <p>其他卡帶主機（例如 Mega Drive）我們沒有找到兩個出處，所以沒有列進表裡。</p>
+
         <h2>各主機用哪種電池？</h2>
         <p>都是鋰鈕扣電池，但尺寸不一樣，所以買新電池前先看舊電池上印的型號。Epilogue 說，Game Boy 的電路板上，電池上方的板子也印著型號。以下是各出處提到的電池：</p>
         <div class="tablewrap">
@@ -116,6 +135,29 @@
         <p>可以。Epilogue 說很多復古遊戲店都提供換電池服務，在日本這是明列的服務項目。<span class="jp">お宝王</span> 替紅白機、超級任天堂、Game Boy、Game Boy Color、Game Boy Advance 與 Nintendo 64 的遊戲換電池，只接受郵寄，每片含工資與稅1,000日圓（2026年11月8日時點），並說明不保證存檔。<span class="jp">ゲーム修理工房 天神地下街店</span> 的 Game Boy 卡帶換電池為3,000日圓起（2026年11月8日時點）。這兩家都是日本國內的服務，從海外送修需要日本的地址或代購服務來寄送與寄回。</p>
         <p>從海外比較簡單的做法，是直接買已經換好新電池的卡帶。日本賣家會標示 <span class="jp">電池交換済み</span> 或 <span class="jp">セーブ電池交換済み</span>，<span class="jp">お宝王</span> 自己的商店也讓買家在部分遊戲加選換電池。</p>
         <p>想要能存檔的卡帶，就避開標示 <span class="jp">ジャンク</span>（故障品／未測試品）的商品：這些是照現況出售，連能不能開機都不保證，更別說存檔。這個詞的意思請看我們的<a href="/blog/zh/2026-08-22-glossary-junk.html">故障品用語集</a>。</p>
+        <h2>怎麼知道存檔電池沒電了？</h2>
+        <p>光看商品資訊是看不出來的，除非賣家寫了。日本賣家常常會寫：2026年10月30日，Buyee 搜尋 <span class="jp">セーブ不可 ゲームボーイ</span> 與 <span class="jp">電池交換済み スーパーファミコン</span> 的前一百筆幾乎都是遊戲，標題用日文寫著「電池沒電、無法存檔」「已換存檔電池」之類的字。要找的就是這些字：</p>
+        <div class="tablewrap">
+        <table class="card-table">
+        <thead><tr><th>日文</th><th>讀音</th><th>意思</th></tr></thead>
+        <tbody>
+        <tr><td data-label="日文"><span class="jp">電池切れ</span></td><td data-label="讀音">denchi-gire</td><td data-label="意思">電池沒電</td></tr>
+        <tr><td data-label="日文"><span class="jp">セーブ不可</span></td><td data-label="讀音">s&#275;bu fuka</td><td data-label="意思">無法存檔</td></tr>
+        <tr><td data-label="日文"><span class="jp">電池交換済み</span>／<span class="jp">セーブ電池交換済み</span></td><td data-label="讀音">denchi k&#333;kan-zumi</td><td data-label="意思">已換（存檔）電池</td></tr>
+        <tr><td data-label="日文"><span class="jp">セーブ確認済み</span></td><td data-label="讀音">s&#275;bu kakunin-zumi</td><td data-label="意思">已確認可存檔</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p>拿到遊戲後就測試：存檔、關機、再開機，看存檔還在不在。日文維基百科補充說，很多遊戲在存檔失敗時會警告卡帶電池快沒電了，而說明書沒有提到這件事，所以可能被當成程式錯誤。Epilogue 介紹了用萬用電表量電池的方法，但那需要拆開卡帶。</p>
+        <h2>日本店家對電池保證什麼？</h2>
+        <p>不保證電池。駿河屋的中古商品販售基準說，使用備份電池的遊戲不保證電池剩餘電量；用快閃記憶體存檔的 Game Boy Advance 遊戲也不保證能存檔；各種電池都是消耗品，不接受退貨或換貨。我們的<a href="/blog/zh/2026-09-16-glossary-condition-rank.html">狀態等級用語集</a>對未拆封品也提到同一點：未拆封不代表電池是新的。</p>
+        <h2>要問賣家什麼？</h2>
+        <p>如果存檔對你很重要，在平台能傳訊息給賣家的地方，下標前先問：</p>
+        <ul>
+          <li><span class="jp">電源を切ったあとも、セーブデータは残りますか？</span> &mdash;&mdash; 關機之後存檔還會留著嗎？</li>
+          <li><span class="jp">セーブ用の電池は交換済みですか？</span> &mdash;&mdash; 存檔用的電池換過了嗎？</li>
+        </ul>
+
         <h2>哪裡買得到已換電池的卡帶或零件？</h2>
         <p>2026年11月8日，Buyee 搜尋 <span class="jp">電池交換済み スーパーファミコン</span> 有2,412筆、<span class="jp">電池交換済み ゲームボーイ</span> 有2,719筆；eBay 搜尋 CR2032 solder tabs 有79筆、3.8&#160;mm security bit 有604筆。Buyee 的搜尋也會找到只含部分字詞的商品，請逐一看標題。</p>
         <p>想找某一款遊戲已換電池的卡帶，先在 Kataban 查出它的日文標題，再在 Buyee 用那個標題加上 <span class="jp">電池交換済み</span> 搜尋。例如以電池存檔的 Game Boy 遊戲《寶可夢 紅》，Kataban 上的日文標題是 <span class="jp">ポケットモンスター 赤</span>，所以 Buyee 要搜尋 <span class="jp">ポケットモンスター 赤 電池交換済み</span>。2026年11月8日，這個搜尋有77筆，其中本作單獨出售的有34筆。</p>
@@ -142,6 +184,12 @@
             <li><span class="jp">ゲーム修理工房 天神地下街店</span>，<a target="_blank" rel="noopener" href="https://game-repair-factory.com/diary/81148/"><span class="jp">ゲームボーイソフトの電池交換は基本的にデータが消えます！注意点まとめ</span></a>&mdash;&mdash;<span class="jp">基本的にセーブデータは消えます</span>；電池負責保存存檔，所以一拆下資料就會消失；Game Boy 卡帶3,000日圓起（2026年11月8日確認）</li>
             <li>維基百科（日文），<a target="_blank" rel="noopener" href="https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97">&#8220;<span class="jp">バッテリーバックアップ</span>&#8221;</a>&mdash;&mdash;不建議使用者自行更換，原則上交給廠商；為了更換而拆下電池時存檔會消失（2026年11月8日確認）</li>
             <li>Buyee 與 eBay，2026年11月8日以桌面瀏覽器搜尋：Buyee <span class="jp">電池交換済み スーパーファミコン</span> 2,412筆、<span class="jp">電池交換済み ゲームボーイ</span> 2,719筆；eBay CR2032 solder tabs 79筆、3.8mm security bit 604筆；Buyee <span class="jp">ポケットモンスター 赤 電池交換済み</span> 77筆，其中《寶可夢 紅》單獨出售34筆（不含與其他遊戲合售、Game Boy Advance 遊戲與北美版）</li>
+            <li>維基百科（日文），<a target="_blank" rel="noopener" href="https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97">&#8220;<span class="jp">バッテリーバックアップ</span>&#8221;</a>&mdash;&mdash;以電池維持 SRAM；卡帶多用鈕扣型鋰電池，壽命約數年加上遊玩時間；沒電後存檔保不住，拆下更換時存檔也會消失；建議交由廠商更換；紅白機首款電池存檔遊戲為1987年，以 RPG 為主；紅白機卡帶要按著重置鍵關機，超級任天堂不需要；1990年代後期的時鐘遊戲存檔保存期較短；很多遊戲會警告卡帶電池消耗；Nintendo 64 與 Game Boy Advance 的遊戲電池備份與非揮發性記憶體並存（2026年10月30日確認）</li>
+            <li>維基百科（英文），<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Saved_game">&#8220;Saved game&#8221;</a>&mdash;&mdash;<em>The Legend of Zelda</em>（1987）與 <em>Kirby&#8217;s Adventure</em>（1993）等卡帶遊戲，把存檔放在卡帶上靠電池維持的 RAM（2026年10月30日確認）</li>
+            <li>Epilogue，<a target="_blank" rel="noopener" href="https://www.epilogue.co/support/cartridges/measuring-battery">&#8220;Measuring Cartridge Battery&#8221;</a>&mdash;&mdash;很多 Game Boy 卡帶靠電池保存存檔；後期 GBA 遊戲用 EEPROM 或快閃記憶體，不需要電池；CR1616 或 CR2025 電池；更換需要焊接技術或帶焊片的電池；很多復古遊戲店提供更換服務；1990年代的原裝電池早已超過預期壽命（2026年10月30日確認）</li>
+            <li>Epilogue，<a target="_blank" rel="noopener" href="https://www.epilogue.co/support/troubleshooting/save-not-loading">&#8220;Save File Not Loading&#8221;</a>&mdash;&mdash;&#8220;For games with battery-backed saves (GB, GBC, and SNES cartridges): A dead battery means saves won&#8217;t persist&#8221;；以及 <a target="_blank" rel="noopener" href="https://www.epilogue.co/support/playing-games/real-time-clock">&#8220;Real-Time Clock (RTC) Games&#8221;</a>&mdash;&mdash;部分卡帶內建時鐘晶片，用於日夜循環與每日事件（2026年10月30日確認）</li>
+            <li>駿河屋，<a target="_blank" rel="noopener" href="https://www.suruga-ya.jp/man/customer_guide/used_item_policy.html"><span class="jp">中古商品販売基準について</span></a>&mdash;&mdash;<span class="jp">バックアップバッテリーを使用しているゲームソフトのバックアップバッテリーにつきましては、残量の保証はございません。</span>快閃記憶體存檔的 Game Boy Advance 遊戲：不保證能存檔；電池屬消耗品，不接受退換（2026年10月30日確認）</li>
+            <li>Buyee，2026年10月30日以桌面瀏覽器搜尋：<span class="jp">セーブ不可 ゲームボーイ</span> 253筆、<span class="jp">電池交換済み スーパーファミコン</span> 2,474筆，前100筆中各有98筆是遊戲；Buyee 的搜尋也會找到只含部分字詞的商品</li>
           </ul>
         </div>
       </div>
