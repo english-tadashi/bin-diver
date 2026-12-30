@@ -7860,4 +7860,51 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/games/ps1/resident-evil-2-slps01222-3.html"/>
   </url>
   <!-- ===== 作品ページここまで ===== -->
+  <!-- ===== お店で見せる日本語カード（/shop-card/・tools/shop_card.py のページ。build_feeds.py の生成物） ===== -->
+
+  <url>
+    <loc>https://gamekataban.com/shop-card/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/shop-card/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/shop-card/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/shop-card/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gamekataban.com/shop-card/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/shop-card/"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/shop-card/zh/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/shop-card/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/shop-card/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/shop-card/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gamekataban.com/shop-card/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/shop-card/"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/shop-card/ko/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/shop-card/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/shop-card/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/shop-card/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gamekataban.com/shop-card/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/shop-card/"/>
+  </url>
+
+  <url>
+    <loc>https://gamekataban.com/shop-card/es/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamekataban.com/shop-card/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://gamekataban.com/shop-card/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gamekataban.com/shop-card/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gamekataban.com/shop-card/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamekataban.com/shop-card/"/>
+  </url>
+  <!-- ===== お店で見せる日本語カード ここまで ===== -->
+
 </urlset>

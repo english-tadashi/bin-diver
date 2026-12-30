@@ -29,6 +29,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=IBM+Plex+Sans+JP:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Press+Start+2P&amp;family=VT323&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/kataban.css">
+<style>
+/* shopcard-css: /shop-card/ への入口の箱 */
+.prose .shopcard-in{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;margin:0 0 22px;padding:14px;background:#241c40;border:2px solid var(--logo-gold);border-radius:10px;color:var(--ink);text-decoration:none;line-height:1.5}
+.prose .shopcard-in img{width:104px;height:auto;margin:0;border-radius:5px}.shopcard-in b{display:block;color:#fff;font-size:18px;line-height:1.35}.shopcard-in .d{display:block;margin:6px 0 8px;font-size:15px}.shopcard-in .go{color:var(--logo-gold);font-weight:700;text-decoration:underline}.prose .shopcard-in:hover .go{color:#fff}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -301,6 +306,7 @@
         <p>19개 매장이 전부는 아닙니다. Mandarake의 플로어 가이드는 이 건물에만 서른 곳이 넘는 매장을 싣고 있고, 여기 사진에 담기지 않은 곳들도 같은 방식입니다. 셔터 하나, 주제 하나, 옆집과 겹치지 않기. 합쳐진 재고 목록도 없고 통합 계산대도 없습니다. 각 매장이 자기 진열대의 가격을 매기고 자기가 팝니다.</p>
 
         <p>게임을 사러 온 사람에게는 결론이 단순합니다. 2층의 Galaxy가 당신이 찾아온 매장이고, 나머지 18개의 문은 동선 글에서 잡은 것보다 시간을 넉넉히 잡아야 하는 이유입니다. 가기 전에 Kataban에서 찾는 물건을 검색해 일본어 제목과 상품 코드(<span class="jp">型番</span>)를 적어 두면, 마지막에 다시 들어갈 문이 어디인지 알고 나머지 층을 편하게 돌 수 있습니다.</p>
+        <a class="shopcard-in" href="/shop-card/ko/"><img src="/shop-card/images/card-thumb-ko.jpg" alt="" width="312" height="555" loading="lazy"><span><b>가기 전에 이 카드를 저장하세요</b><span class="d">점원에게 보여 줄 일본어 문장 여섯 개와 한국어 뜻. 점원은 ‘네’나 ‘아니요’를 가리켜 답합니다.</span><span class="go">무료 카드 받기 <span aria-hidden="true">&rarr;</span></span></span></a>
       </div>
 
       <nav class="prose related" aria-label="관련 글">
