@@ -5,9 +5,16 @@
     <link>https://gamekataban.com/blog/</link>
     <description>Un blog para coleccionistas extranjeros que buscan videojuegos retro japoneses — guías de tiendas, cómo importar, y las historias detrás de los títulos.</description>
     <language>es-es</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:15:35 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:38:55 +0900</lastBuildDate>
     <atom:link href="https://gamekataban.com/rss-es.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Los clásicos japoneses que volvieron en 2026: siete lanzamientos y los originales japoneses que puedes comprar</title>
+      <link>https://gamekataban.com/blog/es/2026-12-31-japanese-classics-revived-2026.html</link>
+      <guid isPermaLink="true">https://gamekataban.com/blog/es/2026-12-31-japanese-classics-revived-2026.html</guid>
+      <description>Siete clásicos volvieron en 2026. De cada uno, el original japonés y su código de producto, como NBF-TC o SLPS 01364, para buscarlo en Kataban.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>Suruga-ya Akihabara Game Hall: la nueva dirección, qué entrada tomar y qué hay dentro</title>
       <link>https://gamekataban.com/blog/es/2026-12-28-suruga-ya-akihabara-game-hall-shop-guide.html</link>
